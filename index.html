@@ -365,6 +365,30 @@ body.auth{background:radial-gradient(1200px 600px at 85% -10%,#E9E1FB 0%,transpa
 .vtl .st:before{content:"";position:absolute;top:16px;left:-50%;width:100%;height:3px;background:#E6E0F3;z-index:0}.vtl .st:first-child:before{display:none}
 .vtl .st b{position:relative;z-index:1;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;margin:0 auto 6px;background:#EFEBF7;color:var(--muted)}
 .vtl .st.ok b{background:#1F8A5B;color:#fff}.vtl .st.ok:before,.vtl .st.cur:before{background:#1F8A5B}.vtl .st.cur b{background:var(--brand);color:#fff;box-shadow:0 0 0 5px #E3DAFB}.vtl .st.cur{color:var(--ink)}
+.who{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+.who-l{border-radius:22px;padding:24px;color:#fff;background:radial-gradient(380px 200px at 100% 0%,rgba(244,183,64,.4),transparent 60%),linear-gradient(140deg,#1c0b4a,#491F9D)}
+.who-l .q{font-size:30px;font-weight:800}.who-l p{font-size:15.5px;line-height:1.6;opacity:.95;margin:8px 0 16px}
+.who-l .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.who-l .facts div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px}
+.who-l .facts b{display:block;font-size:22px;color:#F4B740}.who-l .facts span{font-size:12.5px;opacity:.9}
+.who-r{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;display:flex;flex-direction:column;justify-content:center}
+.hub{position:relative;height:330px;margin:0 auto;width:100%;max-width:380px}
+.hub:before{content:"";position:absolute;left:50%;top:50%;width:256px;height:256px;margin:-128px 0 0 -128px;border-radius:50%;border:2px dashed #D9CCFB}
+.hub .ctr{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:112px;height:112px;border-radius:50%;background:linear-gradient(140deg,#491F9D,#7B57D1);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 0 0 8px #EEE8FA;font-size:13px}
+.hub .sat{position:absolute;left:50%;top:50%;width:0;height:0;transform:rotate(var(--a)) translateY(-128px)}
+.hub .sat>div{position:absolute;transform:translate(-50%,-50%) rotate(calc(-1*var(--a)));background:#fff;border:1px solid #E3DAFB;border-radius:14px;padding:6px 10px;font-size:12px;font-weight:700;white-space:nowrap;display:flex;flex-direction:column;align-items:center;box-shadow:0 6px 16px -10px rgba(42,17,99,.4)}
+.hub .sat span{font-size:20px}
+.vz{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.vzc{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.vzc:hover{transform:translateY(-3px);box-shadow:0 14px 28px -16px rgba(42,17,99,.4)}
+.vzc:before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:var(--c)}
+.vzc .n{position:absolute;right:14px;top:10px;font-size:44px;font-weight:800;color:var(--c);opacity:.12}
+.vzc .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:color-mix(in srgb,var(--c) 14%,#fff)}
+.vzc b{display:block;margin-top:12px;font-size:15px}.vzc p{margin:6px 0 0;font-size:13px;color:var(--muted);line-height:1.5}
+.kbar{display:flex;height:34px;border-radius:10px;overflow:hidden;margin-top:14px;gap:2px}
+.kbar i{display:grid;place-items:center;color:#fff;font-style:normal;font-weight:800;font-size:12.5px}
+.klg{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:10px;font-size:12.5px}.klg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+@media(max-width:900px){.who{grid-template-columns:1fr}.vz{grid-template-columns:1fr 1fr}}@media(max-width:560px){.vz{grid-template-columns:1fr}.who-l .facts{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -863,6 +887,7 @@ function pageBosh(){
    <img src="${MLOGO_H}" alt="Maslahatçi" style="height:64px;max-width:100%">
    <div style="flex:1;min-width:220px;border-left:1px solid rgba(255,255,255,.25);padding-left:20px"><div style="font-size:19px;font-weight:800">Maktab maslahatçilari platformasi</div><div style="opacity:.85;font-size:13px;margin-top:2px">Kundalik, oylik ijro, KPI, Akademiya va Qöllanma — bir joyda</div></div>
    <div class="row" style="gap:8px">${(role.r==='mas'?[['kundalik','📔 Kundalik'],['akademiya','🎓 Akademiya'],['qollanma','📘 Qöllanma']]:[['akademiya','🎓 Akademiya'],['qollanma','📘 Qöllanma']]).filter(([k])=>navPages().includes(k)).map(([k,n])=>`<a href="#${k}" class="btn sm" style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;text-decoration:none">${n}</a>`).join('')}</div></div>
+  ${whoCard()}<div style="height:12px"></div>
   <div class="pghead"><div><span class="lvl">${role.r==='mas'?'Maslahatçi':scoped()&&role.tum?'Tuman darajasi':(scoped()&&role.vil)||view.mapVil?'Viloyat darajasi':'Respublika darajasi'}</span><span class="pgt">${esc(scopeLabel()==='Respublika böyiça'?"Özbekiston Respublikasi":scopeLabel())}</span>
    <div class="s">2026–2027-öquv yili · ${esc(t.label)} · oylik baholaş · 8 mezon × 100 ball</div></div>
    <div class="row" style="gap:6px"><span class="pill ${t.status==='faol'?'p-ok':t.status==='yopiq'?'p-gray':'p-warn'}">Vazifalar: ${t.status==='faol'?'Faol':t.status==='yopiq'?'Yopiq':'Kutilmoqda'}</span>${t.deadline?`<span class="pill p-acc">Muddat: ${esc(t.deadline)}</span>`:''}</div></div>
@@ -2181,6 +2206,37 @@ function vacProfile(open){return `<details class="card" ${open?'open':''} style=
   <div><b>Talablar</b><ul style="font-size:13.5px;padding-left:18px;margin:6px 0">${["Oliy pedagogik yoki psixologik ma'lumot","Yoşlar bilan işlaşga qiziqiş, ijobiy va oçiq muloqot","Jamoada işlaş, vaqtni rejalaştiriş","Pedagogik tajriba afzallik"].map(x=>`<li>${x}</li>`).join('')}</ul></div>
   <div><b>Kompetensiyalar</b><ul style="font-size:13.5px;padding-left:18px;margin:6px 0">${COMP.map(b=>`<li>${esc(b[0])}</li>`).join('')}</ul><div style="font-size:12.5px;color:var(--muted)">Tayinlangandan söng 3 oylik boşlanğiç reja va Akademiya kurslari beriladi.</div></div></div></details>`}
 
+/* ---------- Maslahatçi kim? va asosiy vazifalari (infografika) ---------- */
+function whoCard(){
+  const t=task(view.month);const CC=['#491F9D','#3D6FD9','#0E8F8E','#7B57D1','#E0A100','#E05A9C','#1F8A5B','#F08C1A'];
+  const tot=t.criteria.reduce((a,c)=>a+Number(c.max||0),0)||100;
+  const V=[['🌟',"«Prezident iqtidorli farzandlari» dasturi","Milliy dastur g'oya va maqsadlarini öquvçilar örtasida keng targ'ib qiliş",'#491F9D'],
+   ['🧩',"«Kelajak» tarmoq tögaraklari","Maktabda «Kelajak» markazlari tarmoq tögaraklari faoliyatini tizimli taşkil etiş",'#3D6FD9'],
+   ['🏛',"Tarix va qadriyatlar","Öquvçilarni tarixiy obidalar, madaniy yodgorliklar, milliy va umuminsoniy qadriyatlar bilan taniştiriş",'#0E8F8E'],
+   ['🗣',"Yetakçilik va Öquvçilar kengaşi","Loyihalar, klublar, debatlar va öquvçilarning özini özi boşqariş tuzilmalari",'#7B57D1'],
+   ['🎭',"Madaniyat, kitob, sport, ekologiya","Estetik did, jismoniy faollik, kitobxonlik va tabiatni asraş böyiça loyihalar",'#E0A100'],
+   ['🗂',"Bandlik ma'lumotlar bazasi","Öquvçilarning maktabdan taşqari ta'limga jalb etilganligi bazasini yuritiş",'#E05A9C']];
+  return `<div class="sec"><div><div class="e">Lavozim haqida</div><h2>🧭 Maktab maslahatçisi kim?</h2></div></div>
+  <div class="who rise">
+   <div class="who-l"><div class="q">Maslahatçi —</div>
+    <p>umumiy örta ta'lim maktabida <strong style="color:#F4B740">öquvçilar taşabbuslarini qöllab-quvvatlovçi</strong> mutaxassis. U «Kelajak» markazlarining maktabdagi vakili bölib, öquvçilarning bandligi, yetakçilik könikmalari, iqtidori va kasb tanlaşi uçun maktab, oila va mahallani birlaştiradi.</p>
+    <div class="facts">
+     <div><b>PQ-277</b><span>08.09.2025 — lavozim joriy etilgan</span></div>
+     <div><b>1 ta</b><span>har bir umumta'lim maktabida</span></div>
+     <div><b>= ÖRINBOSAR</b><span>lavozim maoşi direktor örinbosariga teng</span></div>
+     <div><b>+30%</b><span>menejerlik sertifikati uçun ustama (2026-yil 1-sentabrdan)</span></div>
+    </div></div>
+   <div class="who-r"><div class="hub">
+     <div class="ctr"><img src="${MLOGO_V}" alt="Maslahatçi" style="height:62px"></div>
+     ${[['🎒',"Öquvçilar",0],['👪',"Ota-onalar",60],['👩‍🏫',"Öqituvçi va psixolog",120],['🏘',"Mahalla",180],['🏛',"«Kelajak» markazi",240],['🏢',"OTM va korxonalar",300]].map(([i,n,a])=>`<div class="sat" style="--a:${a}deg"><div><span>${i}</span>${n}</div></div>`).join('')}
+    </div><div style="text-align:center;font-size:12px;color:var(--muted);margin-top:4px">Maktab, oila, mahalla va jamoat taşkilotlari hamkorligi</div></div>
+  </div>
+  <div class="sec"><div><div class="e">PQ-277, 7-ilova</div><h2>🎯 Maslahatçining asosiy vazifalari</h2></div></div>
+  <div class="vz rise">${V.map((v,i)=>`<div class="vzc" style="--c:${v[3]}"><div class="n">${i+1}</div><div class="ic">${v[0]}</div><b>${v[1]}</b><p>${v[2]}</p></div>`).join('')}</div>
+  <div class="card" style="margin-top:14px"><div class="row"><h2 style="margin:0">📐 Vazifalar KPI'da qanday ölçanadi — ${esc(t.label)}</h2><span class="sp"></span><span class="pill p-acc">${t.criteria.length} mezon · ${tot} ball</span></div>
+   <div class="kbar">${t.criteria.map((c,i)=>`<i style="flex:${c.max};background:${CC[i%8]}" title="${esc(c.n)}: ${c.max} ball"><span>${c.max}</span></i>`).join('')}</div>
+   <div class="klg">${t.criteria.map((c,i)=>`<span title="${esc(c.n)}"><i style="background:${CC[i%8]}"></i>${esc(DIRS[i]||c.n)} — <b>${c.max}</b></span>`).join('')}</div></div>`;
+}
 function homeCards(allR,all,m){
   const vac=vacOf(scopeFilter()); const sch=schoolsOf(all,vac); const ij=ijroAgg(all); const ms=monthStAgg(all,m);
   const tv=all.map(c=>monthTotal(m,c.id)).filter(x=>x!=null); const avg=tv.length?tv.reduce((a,b)=>a+b,0)/tv.length:null; const exc=tv.filter(x=>x>=86).length;

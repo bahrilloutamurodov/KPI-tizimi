@@ -250,6 +250,121 @@ body.auth{background:radial-gradient(1200px 600px at 85% -10%,#E9E1FB 0%,transpa
 .evf{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:12.5px}
 .evf a{text-decoration:none;color:var(--brand);font-weight:600}.evf small{color:var(--muted)}
 .evbtn{white-space:nowrap;cursor:pointer}
+.ov5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:16px}
+@media(max-width:1100px){.ov5{grid-template-columns:repeat(3,1fr)}}@media(max-width:600px){.ov5{grid-template-columns:1fr 1fr}}
+.ovc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 1px 2px rgba(42,17,99,.04)}
+.ovc .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;flex:none}
+.ovc .ic svg{width:24px;height:24px}
+.ovc .l{color:var(--muted);font-size:12.5px;font-weight:600}
+.ovc .v{font-size:27px;font-weight:800;color:var(--ink);line-height:1.15;white-space:nowrap}
+.ovc .v small{font-size:13px;color:var(--muted);font-weight:600;margin-left:3px}
+.ovc .up{display:inline-block;font-size:11.5px;font-weight:700;color:#1F8A5B;background:#E3F5EC;border-radius:20px;padding:2px 8px;vertical-align:middle;margin-left:6px}
+.ovh{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.ovh .ic{width:36px;height:36px;border-radius:10px;background:var(--lilac);display:grid;place-items:center;color:var(--brand)}
+.ovh .ic svg{width:19px;height:19px}
+.ovh h2{margin:0;font-size:17px}.ovh .s{color:var(--muted);font-size:12px;margin-top:2px}
+.vbars{display:flex;align-items:flex-end;justify-content:space-around;height:200px;border-bottom:1px solid var(--line);position:relative;margin:28px 0 0 34px;background:repeating-linear-gradient(to top,transparent 0 49px,#EFEBF7 49px 50px)}
+.vbars .yax{position:absolute;left:-34px;top:-7px;bottom:-7px;display:flex;flex-direction:column;justify-content:space-between;font-size:10.5px;color:var(--muted)}
+.vbars .b{width:min(110px,22%);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.vbars .b i{display:block;width:100%;border-radius:4px 4px 0 0;min-height:2px;transition:height .4s}
+.vbars .b b{font-size:13px;margin-bottom:6px}
+.vlbl{display:flex;justify-content:space-around;margin-left:34px;font-size:12px;color:var(--muted);margin-top:6px}
+.edu .r{margin:12px 0}.edu .r .row{font-size:12.5px;font-weight:600}.edu .tr{height:8px;border-radius:6px;background:#EFEBF7;margin-top:5px;overflow:hidden}.edu .tr i{display:block;height:100%;border-radius:6px}
+
+/* ---- Bosh sahifa: bo'lim sarlavhalari ---- */
+.sec{display:flex;align-items:flex-end;gap:12px;margin:26px 0 12px}
+.sec .e{font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--brand-l)}
+.sec h2{margin:2px 0 0;font-size:24px;font-weight:800;letter-spacing:-.3px}
+.sec .sp{flex:1}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.rise>*{animation:rise .45s ease both}.rise>*:nth-child(2){animation-delay:.05s}.rise>*:nth-child(3){animation-delay:.1s}.rise>*:nth-child(4){animation-delay:.15s}.rise>*:nth-child(5){animation-delay:.2s}.rise>*:nth-child(6){animation-delay:.25s}.rise>*:nth-child(7){animation-delay:.3s}
+/* ---- Portfolio bento ---- */
+.pf{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px}
+.pf .hero{grid-row:span 2;border-radius:22px;padding:24px;color:#fff;position:relative;overflow:hidden;background:radial-gradient(420px 220px at 100% 0%,rgba(244,183,64,.45),transparent 60%),radial-gradient(300px 200px at 0% 100%,rgba(123,87,209,.9),transparent 70%),linear-gradient(140deg,#1c0b4a,#491F9D);min-height:270px;display:flex;flex-direction:column}
+.pf .hero:before{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:28px solid rgba(255,255,255,.07)}
+.pf .hero .big{font-size:64px;font-weight:800;line-height:1;margin-top:auto;letter-spacing:-1.5px}
+.pf .hero .big small{font-size:16px;font-weight:600;opacity:.8;margin-left:6px;letter-spacing:0}
+.pf .hero .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pf .hero .chip{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:5px 11px;font-size:12.5px;font-weight:600}
+.pf .tile{border-radius:20px;padding:18px;position:relative;overflow:hidden;border:1px solid var(--line);background:#fff;transition:transform .2s,box-shadow .2s;cursor:default}
+.pf .tile:hover{transform:translateY(-3px);box-shadow:0 12px 28px -14px rgba(42,17,99,.35)}
+.pf .tile .em{font-size:26px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center}
+.pf .tile .n{font-size:34px;font-weight:800;margin-top:12px;line-height:1}
+.pf .tile .n small{font-size:13px;color:var(--muted);font-weight:600;margin-left:4px}
+.pf .tile .t{font-weight:700;margin-top:4px}
+.pf .tile .s{font-size:12px;color:var(--muted);margin-top:4px}
+.pf .tile .bg{position:absolute;right:-14px;bottom:-22px;font-size:92px;opacity:.09;transform:rotate(-12deg);pointer-events:none}
+.pf .wide{grid-column:span 2}
+.pf .panel{border-radius:20px;border:1px solid var(--line);background:#fff;padding:18px;min-width:0}
+.pf .panel h3{margin:0 0 10px;font-size:15px}
+.rcnt{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.rcnt::-webkit-scrollbar{height:6px}.rcnt::-webkit-scrollbar-thumb{background:#DCD3F2;border-radius:6px}
+.rc{flex:0 0 220px;scroll-snap-align:start;border-radius:16px;padding:14px;background:linear-gradient(160deg,#FBF9FF,#F3EEFD);border:1px solid #E8E0FA;text-decoration:none;color:inherit;display:block;transition:transform .2s}
+.rc:hover{transform:translateY(-3px)}
+.rc .ty{display:inline-flex;gap:5px;align-items:center;font-size:11px;font-weight:700;border-radius:20px;padding:3px 9px;color:#fff}
+.rc b.ti{display:block;margin:8px 0 2px;font-size:14px;line-height:1.3}
+.rc .rlv{font-size:12px;color:var(--brand);font-weight:700}
+.rc .who{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:12px;color:var(--muted)}
+.tops .r{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}.tops .r:last-child{border:0}
+.tops .cnt{margin-left:auto;font-weight:800;background:var(--lilac);color:var(--brand);border-radius:20px;padding:2px 10px;font-size:12.5px}
+@media(max-width:1000px){.pf{grid-template-columns:1fr 1fr}.pf .hero{grid-column:span 2;grid-row:auto}.pf .wide{grid-column:span 2}}
+@media(max-width:600px){.pf{grid-template-columns:1fr}.pf .hero,.pf .wide{grid-column:auto}}
+/* ---- Statistika bento ---- */
+.ovc{transition:transform .2s,box-shadow .2s}.ovc:hover{transform:translateY(-3px);box-shadow:0 12px 26px -14px rgba(42,17,99,.3)}
+.ovc.hl{background:linear-gradient(135deg,#491F9D,#7B57D1);border:0;color:#fff}
+.ovc.hl .l{color:rgba(255,255,255,.8)}.ovc.hl .v{color:#fff}.ovc.hl .ic{background:rgba(255,255,255,.18)!important;color:#fff!important}
+.ovc.hl .up{background:rgba(255,255,255,.2);color:#fff}
+/* ---- Yangiliklar ---- */
+.nwg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:1000px){.nwg{grid-template-columns:1fr 1fr}}@media(max-width:620px){.nwg{grid-template-columns:1fr}}
+.nwc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;flex-direction:column;box-shadow:0 2px 10px -6px rgba(42,17,99,.18);transition:transform .2s,box-shadow .2s}
+.nwc:hover{transform:translateY(-4px);box-shadow:0 18px 34px -18px rgba(42,17,99,.4)}
+.nwc .cv{position:relative;height:178px;border-radius:12px;overflow:hidden;background:#EEE8FA}
+.nwc .cv img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.nwc:hover .cv img{transform:scale(1.05)}
+.nwc .cv .ph{width:100%;height:100%;display:grid;place-items:center;font-size:58px}
+.nwc .cat{position:absolute;left:8px;bottom:8px;display:inline-flex;gap:5px;align-items:center;color:#fff;font-size:11.5px;font-weight:700;border-radius:7px;padding:4px 9px}
+.nwc .pin{position:absolute;right:8px;top:8px;background:#fff;border-radius:7px;padding:3px 7px;font-size:11px;font-weight:700}
+.nwc .mt{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px;margin:12px 4px 6px}
+.nwc h3{margin:0 4px;font-size:16.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nwc:hover h3{color:var(--brand-l)}
+.nwc p{margin:8px 4px 14px;color:var(--muted);font-size:13px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nwc .go{margin-top:auto;background:#D9CCFB;color:#2A1163;border:0;border-radius:10px;padding:10px;font-weight:600;cursor:pointer;width:100%}
+.nwc .go:hover{background:#C9B6FA}
+.nwbtn{background:#D9CCFB;color:#2A1163;border:0;border-radius:10px;padding:10px 16px;font-weight:600;cursor:pointer}
+
+.rs-hero{background:linear-gradient(120deg,#1c0b4a,#491F9D 60%,#7B57D1);color:#fff;border:0;margin-bottom:16px;border-radius:20px}
+.rs-tab{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:20px;padding:7px 14px;font-weight:700;cursor:pointer;font-size:13px}
+.rs-tab.on{background:#fff;color:#2A1163}
+.tile-t{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;transition:transform .2s,box-shadow .2s}
+.tile-t:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(42,17,99,.35)}
+.tile-t .em{width:42px;height:42px;border-radius:12px;background:var(--lilac);display:grid;place-items:center;font-size:21px;flex:none}
+.libl{display:flex;flex-direction:column;gap:12px}
+.libc{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;transition:box-shadow .2s}
+.libc:hover{box-shadow:0 10px 24px -14px rgba(42,17,99,.35)}
+.libc .th{width:132px;height:92px;border-radius:12px;flex:none;position:relative;overflow:hidden;display:grid;place-items:center;font-size:38px;color:#fff}
+.libc .th img{width:100%;height:100%;object-fit:cover}
+.libc .th i{position:absolute;left:6px;top:6px;background:#fff;color:#2A1163;font-style:normal;font-size:11px;font-weight:800;border-radius:6px;padding:2px 7px}
+.libc h3{margin:6px 0 4px;font-size:15.5px}
+.libc .acts{display:flex;flex-direction:column;gap:6px;flex:none}
+@media(max-width:640px){.libc{flex-wrap:wrap}.libc .acts{flex-direction:row}}
+.pgn{display:flex;gap:6px;justify-content:center;margin:16px 0}.pgn button{min-width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:700}.pgn button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.lk{width:34px;height:30px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:700;margin-left:4px}.lk.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fbw{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:28px auto 70px;padding:12px 16px;background:#fff;border:1px solid var(--line);border-radius:14px;max-width:560px;font-size:13.5px;color:var(--muted);font-weight:600}
+.fbw button{font-size:22px;background:none;border:0;cursor:pointer;opacity:.55;transition:transform .15s,opacity .15s;padding:2px 4px}.fbw button:hover,.fbw button.on{opacity:1;transform:scale(1.2)}
+.fbw em{color:#1F8A5B;font-style:normal}
+.ai-fab{position:fixed;right:24px;bottom:92px;z-index:40;border:0;border-radius:24px;padding:11px 16px;font-weight:800;color:#fff;cursor:pointer;background:linear-gradient(135deg,#F4B740,#E05A9C 55%,#7B57D1);box-shadow:0 10px 24px -8px rgba(123,87,209,.6)}
+.aip{position:fixed;right:24px;bottom:150px;width:min(380px,calc(100vw - 32px));height:min(540px,calc(100vh - 180px));background:#fff;border-radius:18px;box-shadow:0 24px 60px -16px rgba(28,11,74,.45);z-index:60;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line)}
+.aih{display:flex;align-items:center;gap:6px;padding:12px 14px;background:linear-gradient(120deg,#1c0b4a,#7B57D1);color:#fff}.aih button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:8px;width:28px;height:28px;cursor:pointer;font-size:15px}
+.aib{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px;background:#FAF8FE}
+.aim{max-width:88%;padding:9px 12px;border-radius:14px;font-size:13.5px;line-height:1.5;white-space:pre-wrap}.aim.user{align-self:flex-end;background:var(--brand);color:#fff;border-bottom-right-radius:4px}.aim.assistant{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px}
+.aiaud{display:block;width:100%;text-align:left;padding:11px 14px;margin-bottom:8px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:700;font-size:14px}.aiaud:hover{border-color:var(--brand-l);background:var(--lilac)}
+.aif{display:flex;gap:6px;padding:10px;border-top:1px solid var(--line)}.aif input{flex:1;border-radius:10px}.aif button{border:0;background:var(--brand);color:#fff;border-radius:10px;width:42px;cursor:pointer}
+.vtl{display:flex;gap:0;margin-top:14px;overflow-x:auto}
+.vtl .st{flex:1;min-width:110px;text-align:center;position:relative;font-size:12.5px;color:var(--muted);font-weight:600}
+.vtl .st:before{content:"";position:absolute;top:16px;left:-50%;width:100%;height:3px;background:#E6E0F3;z-index:0}.vtl .st:first-child:before{display:none}
+.vtl .st b{position:relative;z-index:1;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;margin:0 auto 6px;background:#EFEBF7;color:var(--muted)}
+.vtl .st.ok b{background:#1F8A5B;color:#fff}.vtl .st.ok:before,.vtl .st.cur:before{background:#1F8A5B}.vtl .st.cur b{background:var(--brand);color:#fff;box-shadow:0 0 0 5px #E3DAFB}.vtl .st.cur{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -285,7 +400,7 @@ const ls = {get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.p
 /* Namuna (demo) rejimi uçun soxta ma'lumotlar — faqat brauzer xotirasida, umumiy bazaga yozilmaydi */
 const DEMO_DATA={"counselors":[{"id":"c-xolmatov","fio":"Xolmatov Elmurod Ermuhammatoviç","maktab":"Andijon şahar 1-maktab","viloyat":"Andijon viloyati","tuman":"Andijon şahri","tyil":1988},{"id":"c-demo01","fio":"Karimova Dilnoza","maktab":"21-umumiy örta ta'lim maktabi","viloyat":"Toşkent şahri","tuman":"Çilonzor tumani","demo":true,"tyil":1995},{"id":"c-demo02","fio":"Rasulov Jasur","maktab":"10-umumiy örta ta'lim maktabi","viloyat":"Toşkent şahri","tuman":"Yunusobod tumani","demo":true,"tyil":1983},{"id":"c-demo03","fio":"Toşmatova Nigora","maktab":"26-umumiy örta ta'lim maktabi","viloyat":"Toşkent şahri","tuman":"Mirzo Uluğbek tumani","demo":true,"tyil":1999},{"id":"c-demo04","fio":"Yusupov Sardor","maktab":"42-umumiy örta ta'lim maktabi","viloyat":"Andijon viloyati","tuman":"Andijon şahri","demo":true,"tyil":1972},{"id":"c-demo05","fio":"Abdullayeva Malika","maktab":"4-umumiy örta ta'lim maktabi","viloyat":"Andijon viloyati","tuman":"Asaka tumani","demo":true,"tyil":1990},{"id":"c-demo06","fio":"Nazarov Bekzod","maktab":"5-umumiy örta ta'lim maktabi","viloyat":"Samarqand viloyati","tuman":"Samarqand şahri","demo":true,"tyil":1979},{"id":"c-demo07","fio":"Ergaşeva Gulnora","maktab":"53-umumiy örta ta'lim maktabi","viloyat":"Samarqand viloyati","tuman":"Urgut tumani","demo":true,"tyil":1968},{"id":"c-demo08","fio":"Saidov Ulugbek","maktab":"35-umumiy örta ta'lim maktabi","viloyat":"Farğona viloyati","tuman":"Marğilon şahri","demo":true,"tyil":1993},{"id":"c-demo09","fio":"Qodirova Feruza","maktab":"7-umumiy örta ta'lim maktabi","viloyat":"Namangan viloyati","tuman":"Çust tumani","demo":true,"tyil":1986},{"id":"c-demo10","fio":"Mirzayev Aziz","maktab":"24-umumiy örta ta'lim maktabi","viloyat":"Buxoro viloyati","tuman":"Ğijduvon tumani","demo":true,"tyil":1975},{"id":"c-demo11","fio":"Rahimova Zarina","maktab":"38-umumiy örta ta'lim maktabi","viloyat":"Qaşqadaryo viloyati","tuman":"Qarşi şahri","demo":true,"tyil":1997},{"id":"c-demo12","fio":"Isroilov Otabek","maktab":"4-umumiy örta ta'lim maktabi","viloyat":"Xorazm viloyati","tuman":"Urganç şahri","demo":true,"tyil":1981}],"scores":[{"id":"2026-09_c-xolmatov","m":"2026-09","cid":"c-xolmatov","v":[15,10,5,10,8,9,7,10],"total":74,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-xolmatov","m":"2026-10","cid":"c-xolmatov","v":[18,14,9,14,9,9,8,9],"total":90,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo01","m":"2026-09","cid":"c-demo01","v":[17,12,9,13,9,8,9,10],"total":87,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo01","m":"2026-10","cid":"c-demo01","v":[19,14,8,14,8,8,9,8],"total":88,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo02","m":"2026-09","cid":"c-demo02","v":[14,11,7,11,6,7,6,6],"total":68,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo02","m":"2026-10","cid":"c-demo02","v":[15,11,7,10,7,8,7,8],"total":73,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo03","m":"2026-09","cid":"c-demo03","v":[12,9,7,9,6,7,6,7],"total":63,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo03","m":"2026-10","cid":"c-demo03","v":[14,9,7,9,6,8,6,8],"total":67,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo04","m":"2026-09","cid":"c-demo04","v":[11,9,6,8,5,5,6,4],"total":54,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo04","m":"2026-10","cid":"c-demo04","v":[9,7,6,7,6,5,6,6],"total":52,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo05","m":"2026-09","cid":"c-demo05","v":[15,12,7,12,7,7,7,6],"total":73,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo05","m":"2026-10","cid":"c-demo05","v":[13,11,7,12,7,6,7,7],"total":70,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo06","m":"2026-09","cid":"c-demo06","v":[11,9,6,10,6,5,5,5],"total":57,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo06","m":"2026-10","cid":"c-demo06","v":[10,9,5,10,5,5,5,6],"total":55,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo07","m":"2026-09","cid":"c-demo07","v":[15,10,9,13,8,8,8,9],"total":80,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo07","m":"2026-10","cid":"c-demo07","v":[18,12,8,11,7,8,7,7],"total":78,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo08","m":"2026-09","cid":"c-demo08","v":[18,13,10,13,9,9,10,10],"total":92,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo08","m":"2026-10","cid":"c-demo08","v":[17,13,9,14,10,10,9,8],"total":90,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo09","m":"2026-09","cid":"c-demo09","v":[17,11,7,10,8,8,7,8],"total":76,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo09","m":"2026-10","cid":"c-demo09","v":[14,10,8,10,8,8,8,7],"total":73,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo10","m":"2026-09","cid":"c-demo10","v":[14,13,8,13,8,7,8,8],"total":79,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo10","m":"2026-10","cid":"c-demo10","v":[16,12,9,13,7,7,8,9],"total":81,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo11","m":"2026-09","cid":"c-demo11","v":[12,10,7,10,6,5,6,6],"total":62,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo11","m":"2026-10","cid":"c-demo11","v":[13,10,6,11,5,5,6,6],"total":62,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-09_c-demo12","m":"2026-09","cid":"c-demo12","v":[17,11,6,12,7,8,8,6],"total":75,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"},{"id":"2026-10_c-demo12","m":"2026-10","cid":"c-demo12","v":[14,11,6,12,7,7,6,8],"total":71,"by":"Hududiy mutaxassis (namuna)","at":"2026-11-05T09:00:00Z"}],"news":[{"id":"n-launch","kind":"yangilik","title":"Maktab maslahatçilari KPI platformasi işga tuşirildi","body":"Endi har bir maslahatçining oylik faoliyati 8 mezon böyiça 100 ballik tizimda baholanadi. Natijalar va reyting har oy şu platformada e'lon qilinadi.","date":"2026-11-10","pinned":true},{"id":"n-nov","kind":"elon","title":"Noyabr oyi vazifalari e'lon qilindi","body":"Noyabr 2026 uçun 8 ta mezon \"Oylik vazifalar\" böyimida joylandi. Bajarilgan işlar dalillarini tuman/şahar mutaxassisiga topşiring.","date":"2026-11-01","pinned":false},{"id":"n-tartib","kind":"elon","title":"Ball kiritiş tartibi","body":"Hududiy mutaxassislar maslahatçilar topşirgan dalillar asosida platformaga faqat ballni kiritadi. Oy 8 mezon tölik baholanganda reytingga tuşadi.","date":"2026-11-01","pinned":false}]};
 function resetDemo(){try{['counselors','scores','news','reports','verify','wverify','appealres','mentors','best','audit','staff','req','reqrej','tasks','role','demoLoaded'].forEach(k=>localStorage.removeItem('kpi.'+k))}catch(e){}location.hash='';location.reload()}
-const S = {courses:[],media:[],candst:[],cand:[],guide:[],metod:[],inimod:[],cases:[],settings:[],annual:[],vacancies:[],recheck:[],staff:[],req:[],reqrej:[],counselors:[],tasks:[],scores:[],news:[],reports:[],verify:[],wverify:[],appealres:[],mentors:[],best:[],audit:[]};
+const S = {fb:[],courses:[],media:[],candst:[],cand:[],guide:[],metod:[],inimod:[],cases:[],settings:[],annual:[],vacancies:[],recheck:[],staff:[],req:[],reqrej:[],counselors:[],tasks:[],scores:[],news:[],reports:[],verify:[],wverify:[],appealres:[],mentors:[],best:[],audit:[]};
 const Auth = {uid:null, owner:false, editor:false, U:null};
 const names = {};
 const Store = {
@@ -299,7 +414,7 @@ const Store = {
       fixRole();
       try{ if(Auth.editor||Auth.owner){db.collection('cand').onSnapshot(s=>{S.cand=s.docs.map(d=>({id:d.id,...d.data()}));render()},e=>{})} else if(Auth.uid){const dr=db.collection('cand').doc(Auth.uid);const put=d=>{S.cand=d&&d.exists?[{id:Auth.uid,...d.data()}]:[];render()};if(dr.onSnapshot)dr.onSnapshot(put,e=>{});else dr.get().then(put).catch(()=>{})} }catch(e){}
       const timer=setTimeout(()=>{if(!this._loaded){toast("Ma'lumotlar bazasiga hali ulanib bölmadi")}},10000);
-      ['counselors','tasks','scores','news','reports','verify','wverify','appealres','mentors','best','audit','staff','req','reqrej','settings','annual','vacancies','recheck','cases','metod','inimod','guide','courses','media','candst'].forEach(col=>{
+      ['counselors','tasks','scores','news','reports','verify','wverify','appealres','mentors','best','audit','staff','req','reqrej','settings','annual','vacancies','recheck','cases','metod','inimod','guide','courses','media','candst','fb'].forEach(col=>{
         const q=col==='audit'?db.collection('audit').orderBy('at','desc').limit(400):db.collection(col);
         q.onSnapshot(s=>{
           S[col]=s.docs.map(d=>({id:d.id,...d.data()}));
@@ -310,7 +425,7 @@ const Store = {
     } else {
       this.mode='local'; Auth.uid='local'; Auth.owner=true; Auth.editor=true; fixRole();
       if(!ls.get('kpi.demoLoaded',false)&&!(ls.get('kpi.counselors',[])||[]).length){for(const k of ['counselors','scores','news'])ls.set('kpi.'+k,DEMO_DATA[k]);demoWork();ls.set('kpi.demoLoaded',true)}
-      S.counselors=ls.get('kpi.counselors',[]); S.scores=ls.get('kpi.scores',[]); S.news=ls.get('kpi.news',[]); S.reports=ls.get('kpi.reports',[]); S.verify=ls.get('kpi.verify',[]); ['wverify','appealres','mentors','best','audit','staff','req','reqrej','settings','annual','vacancies','recheck','cases','metod','inimod','guide','courses','media','candst','cand'].forEach(k=>S[k]=ls.get('kpi.'+k,[]));
+      S.counselors=ls.get('kpi.counselors',[]); S.scores=ls.get('kpi.scores',[]); S.news=ls.get('kpi.news',[]); S.reports=ls.get('kpi.reports',[]); S.verify=ls.get('kpi.verify',[]); ['wverify','appealres','mentors','best','audit','staff','req','reqrej','settings','annual','vacancies','recheck','cases','metod','inimod','guide','courses','media','candst','cand','fb'].forEach(k=>S[k]=ls.get('kpi.'+k,[]));
       S.tasks=ls.get('kpi.tasks',null) || DEFAULT_TASKS.map(t=>({id:t.key,...t}));
       render();
     }
@@ -675,16 +790,20 @@ function regionAgg(m,v){const cs=S.counselors.filter(c=>c.viloyat===v);const tv=
 function mapCard(m){
   const sel=view.mapVil||'';
   const agg={};UZMAP.f.forEach(f=>agg[f.v]=regionAgg(m,f.v));
-  const fill=a=>a.avg!=null?lvl(a.avg).c:(a.n?'#CFC6E6':'#E5E0F1');
+  /* Joriy oyda baho bölmasa — oxirgi baholangan oy natijasi bilan; umuman baho bölmasa — hududning öz rangi */
+  const mi=MONTHS.findIndex(x=>x.key===m);
+  UZMAP.f.forEach(f=>{const a=agg[f.v];if(a.avg==null){for(let j=mi-1;j>=0;j--){const b=regionAgg(MONTHS[j].key,f.v);if(b.avg!=null){a.avg=b.avg;a.prev=MONTHS[j].short;break}}}});
+  const PAL=['#B9A6EC','#9FC3F0','#A8DCC4','#F3C98B','#F2A9A0','#C7B3E6','#94D1DB','#D8E39A','#F0B6D3','#B4C6E8','#E8C39E','#A9D6A1','#CDB8F2','#9EC9E0'];
+  const fill=(a,i)=>a.avg!=null?lvl(a.avg).c:PAL[i%PAL.length];
   const svg=`<svg viewBox="-10 -10 ${UZMAP.W+20} ${UZMAP.H+20}" class="uzmap" role="img" aria-label="Özbekiston xaritasi">
-   ${UZMAP.f.map(f=>{const a=agg[f.v];return `<path d="${f.p}" data-vil="${esc(f.v)}" class="${sel===f.v?'on':''}${sel&&sel!==f.v?' dim':''}" style="fill:${fill(a)}"><title>${esc(f.v)} — ${a.n} maslahatçi, örtaça ${fmt(a.avg)}</title></path>`}).join('')}
-   ${UZMAP.f.map(f=>{const a=agg[f.v];const tiny=f.v==='Toşkent şahri';const small=tiny||f.v==='Andijon viloyati'||f.v==='Sirdaryo viloyati';const x=tiny?f.cx-46:f.cx,y=tiny?f.cy-30:f.cy;return `<g class="lbl" data-vil="${esc(f.v)}">${tiny?`<circle cx="${f.cx}" cy="${f.cy}" r="4" fill="#2A1163"/>`:''}<text x="${x}" y="${y}" text-anchor="middle" style="font-size:${small?11:14}px">${esc(f.s)}</text><text x="${x}" y="${y+(small?13:17)}" text-anchor="middle" class="v" style="font-size:${small?11:14}px">${a.avg==null?'—':fmt(a.avg)}</text></g>`}).join('')}
+   ${UZMAP.f.map((f,i)=>{const a=agg[f.v];return `<path d="${f.p}" data-vil="${esc(f.v)}" class="${sel===f.v?'on':''}${sel&&sel!==f.v?' dim':''}" style="fill:${fill(a,i)}${a.prev?';opacity:.8':''}"><title>${esc(f.v)} — ${a.n} maslahatçi, örtaça ${fmt(a.avg)}${a.prev?' ('+a.prev+' oyi natijasi)':''}</title></path>`}).join('')}
+   ${UZMAP.f.map(f=>{const a=agg[f.v];const tiny=f.v==='Toşkent şahri';const small=tiny||f.v==='Andijon viloyati'||f.v==='Sirdaryo viloyati';const x=tiny?f.cx-46:f.cx,y=tiny?f.cy-30:f.cy;return `<g class="lbl" data-vil="${esc(f.v)}">${tiny?`<circle cx="${f.cx}" cy="${f.cy}" r="4" fill="#2A1163"/>`:''}<text x="${x}" y="${y}" text-anchor="middle" style="font-size:${small?11:14}px">${esc(f.s)}</text><text x="${x}" y="${y+(small?13:17)}" text-anchor="middle" class="v" style="font-size:${small?11:14}px">${a.avg==null?'—':fmt(a.avg)+(a.prev?'*':'')}</text></g>`}).join('')}
   </svg>`;
   let side;
   if(!sel){
     const rows=Object.entries(agg).filter(([v,a])=>a.n).sort((a,b)=>(b[1].avg??-1)-(a[1].avg??-1));
     side=`<h2>Hududni tanlang</h2><p class="sub" style="margin-top:-6px">Xaritadagi viloyatni bosing — sahifadagi barça körsatkiçlar öşa hudud böyiça çiqadi.</p>
-     <table>${rows.map(([v,a],i)=>`<tr data-vil="${esc(v)}" style="cursor:pointer"><td style="width:26px"><b>${i+1}</b></td><td>${esc(v)}</td><td class="n">${a.n} nafar</td><td class="n"><b>${fmt(a.avg)}</b></td></tr>`).join('')||'<tr><td class="empty">Ma\'lumot yöq</td></tr>'}</table>`;
+     <table>${rows.map(([v,a],i)=>`<tr data-vil="${esc(v)}" style="cursor:pointer"><td style="width:26px"><b>${i+1}</b></td><td>${esc(v)}</td><td class="n">${a.n} nafar</td><td class="n"><b>${fmt(a.avg)}${a.prev?'*':''}</b></td></tr>`).join('')||'<tr><td class="empty">Ma\'lumot yöq</td></tr>'}</table>`;
   } else {
     const a=agg[sel]; const cs=S.counselors.filter(c=>c.viloyat===sel);
     const ds=[...new Set(cs.map(c=>c.tuman).filter(Boolean))].map(d=>{const dc=cs.filter(c=>c.tuman===d);const tv=dc.map(c=>monthTotal(m,c.id)).filter(x=>x!=null);return {d,n:dc.length,w:dc.reduce((s,c)=>s+itemsOf(c.id,m).length,0),avg:tv.length?tv.reduce((x,y)=>x+y,0)/tv.length:null}}).sort((x,y)=>(y.avg??-1)-(x.avg??-1));
@@ -699,12 +818,12 @@ function mapCard(m){
      <div class="tw" style="max-height:200px"><table><tr><th>Tuman / şahar</th><th class="n">Maslahatçi</th><th class="n">Işlar</th><th class="n">Örtaça</th></tr>${ds.map(x=>`<tr><td>${esc(x.d)}</td><td class="n">${x.n}</td><td class="n">${x.w}</td><td class="n"><b>${fmt(x.avg)}</b></td></tr>`).join('')||'<tr><td colspan=4 class="empty">Maslahatçilar kiritilmagan</td></tr>'}</table></div>
      ${top.length?`<div style="margin-top:10px">${top.map((x,i)=>`<div class="row" style="gap:8px;margin:6px 0;flex-wrap:nowrap"><div class="rank r${i+1}">${i+1}</div>${avatar(x.c.id,28)}<div style="flex:1">${pLink(x.c)}<div style="color:var(--muted);font-size:12px">${esc(x.c.tuman||'')}</div></div><b>${x.v}</b></div>`).join('')}</div>`:''}`;
   }
-  return `<div class="card" style="margin-bottom:16px"><div class="grid g21" style="align-items:start"><div><div class="row" style="margin-bottom:6px"><h2 style="margin:0">Özbekiston xaritasi — ${esc(task(m).label)}</h2><span class="sp"></span><div class="lg">${LEVELS.map(l=>`<span><i style="background:${l.c}"></i>${l.n}</span>`).join('')}<span><i style="background:#CFC6E6"></i>Baholanmagan</span></div></div>${svg}<div class="mode">Xarita: Natural Earth ma'lumotlari asosida (Highsoft)</div></div><div>${side}</div></div></div>`;
+  return `<div class="card" style="margin-bottom:16px"><div class="grid g21" style="align-items:start"><div><div class="row" style="margin-bottom:6px"><h2 style="margin:0">Özbekiston xaritasi — ${esc(task(m).label)}</h2><span class="sp"></span><div class="lg">${LEVELS.map(l=>`<span><i style="background:${l.c}"></i>${l.n}</span>`).join('')}<span><i style="background:linear-gradient(90deg,#B9A6EC,#9FC3F0,#A8DCC4,#F3C98B)"></i>Baholanmagan</span></div></div>${svg}<div class="mode">${Object.values(agg).some(a=>a.prev)?'* — bu oy hali baholanmagan, oxirgi baholangan oy natijasi körsatilgan. ':''}Xarita: Natural Earth ma'lumotlari asosida (Highsoft)</div></div><div>${side}</div></div></div>`;
 }
 
 /* ---------- Navigatsiya ---------- */
-const PAGE_NAMES={akademiya:'Akademiya',get nomzod(){return role.r==='nomzod'?'Anketam':'Kadrlar zaxirasi'},kundalik:'Kundalik',qollanma:'Qöllanma',rivoj:'Rivojlaniş',reja:'Yillik reja',xodimlar:'Mutaxassislar',bosh:'Boş sahifa',vazifalar:'Oylik vazifalar',baholash:'Ball kiritiş',reyting:'Reyting',tahlil:'Tahlil',tajriba:'Tajribalar',maslahatchilar:'Maslahatçilar',mening:'Mening sahifam'};
-function navPages(){const r=role.r;return r==='nomzod'?['nomzod','akademiya','qollanma']:r==='mas'?['bosh','mening','kundalik','reja','vazifalar','reyting','akademiya','tajriba','rivoj','qollanma']:r==='kuz'?['bosh','reja','vazifalar','reyting','tahlil','tajriba','akademiya','rivoj','kundalik','qollanma','maslahatchilar']:r==='hudud'?['bosh','reja','vazifalar','baholash','reyting','tahlil','tajriba','akademiya','rivoj','kundalik','qollanma','maslahatchilar','nomzod']:['bosh','reja','vazifalar','reyting','tahlil','tajriba','akademiya','rivoj','kundalik','qollanma','maslahatchilar','nomzod','xodimlar']}
+const PAGE_NAMES={akademiya:'Akademiya',get nomzod(){return role.r==='nomzod'?'Anketam':'Kadrlar zaxirasi'},kundalik:'Kundalik',qollanma:'Qöllanma',rivoj:'Rivojlaniş',reja:'Yillik reja',xodimlar:'Mutaxassislar',bosh:'Boş sahifa',vazifalar:'Oylik vazifalar',baholash:'Ball kiritiş',reyting:'Reyting',tahlil:'Tahlil',tajriba:'Tajribalar',maslahatchilar:'Maslahatçilar',mening:'Mening sahifam',resurs:'Resurslar',vosita:'Vositalar'};
+function navPages(){const r=role.r;return r==='nomzod'?['nomzod','akademiya','resurs','qollanma']:r==='mas'?['bosh','mening','kundalik','reja','vazifalar','reyting','akademiya','tajriba','rivoj','vosita','resurs','qollanma']:r==='kuz'?['bosh','reja','vazifalar','reyting','tahlil','tajriba','akademiya','rivoj','kundalik','vosita','resurs','qollanma','maslahatchilar']:r==='hudud'?['bosh','reja','vazifalar','baholash','reyting','tahlil','tajriba','akademiya','rivoj','kundalik','vosita','resurs','qollanma','maslahatchilar','nomzod']:['bosh','reja','vazifalar','reyting','tahlil','tajriba','akademiya','rivoj','kundalik','vosita','resurs','qollanma','maslahatchilar','nomzod','xodimlar']}
 let view={month:curMonthKey(),rtab:'oy',vil:'',tum:'',q:''};
 function page(){const h=location.hash.slice(1);if(h.startsWith('m-'))return 'profil';return navPages().includes(h)?h:navPages()[0]}
 window.addEventListener('hashchange',render);
@@ -744,27 +863,25 @@ function pageBosh(){
    <img src="${MLOGO_H}" alt="Maslahatçi" style="height:64px;max-width:100%">
    <div style="flex:1;min-width:220px;border-left:1px solid rgba(255,255,255,.25);padding-left:20px"><div style="font-size:19px;font-weight:800">Maktab maslahatçilari platformasi</div><div style="opacity:.85;font-size:13px;margin-top:2px">Kundalik, oylik ijro, KPI, Akademiya va Qöllanma — bir joyda</div></div>
    <div class="row" style="gap:8px">${(role.r==='mas'?[['kundalik','📔 Kundalik'],['akademiya','🎓 Akademiya'],['qollanma','📘 Qöllanma']]:[['akademiya','🎓 Akademiya'],['qollanma','📘 Qöllanma']]).filter(([k])=>navPages().includes(k)).map(([k,n])=>`<a href="#${k}" class="btn sm" style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;text-decoration:none">${n}</a>`).join('')}</div></div>
+  ${newsSection()}<div style="height:28px"></div>
   <div class="pghead"><div><span class="lvl">${role.r==='mas'?'Maslahatçi':scoped()&&role.tum?'Tuman darajasi':(scoped()&&role.vil)||view.mapVil?'Viloyat darajasi':'Respublika darajasi'}</span><span class="pgt">${esc(scopeLabel()==='Respublika böyiça'?"Özbekiston Respublikasi":scopeLabel())}</span>
    <div class="s">2026–2027-öquv yili · ${esc(t.label)} · oylik baholaş · 8 mezon × 100 ball</div></div>
    <div class="row" style="gap:6px"><span class="pill ${t.status==='faol'?'p-ok':t.status==='yopiq'?'p-gray':'p-warn'}">Vazifalar: ${t.status==='faol'?'Faol':t.status==='yopiq'?'Yopiq':'Kutilmoqda'}</span>${t.deadline?`<span class="pill p-acc">Muddat: ${esc(t.deadline)}</span>`:''}</div></div>
   ${monthTabs(m,'mt')}
-  ${role.r==='resp'?mapCard(m):''}
+  ${role.r==='resp'?`<div class="sec"><div><div class="e">Hududlar kesimida</div><h2>🗺 Respublika xaritasi</h2></div></div>`+mapCard(m):''}
+  ${role.r!=='mas'?`<div class="sec"><div><div class="e">Umumiy körsatkiçlar</div><h2>📊 Statistika</h2></div></div>`+statsOverview(all):''}
   ${notifCard()}
   ${homeCards(allR,all,m)}
   ${leaderWidget(scoped()?scopeList().filter(isActiveC):S.counselors.filter(isActiveC))}
   ${drillCard(all,m)}
   ${role.r==='mas'&&myCid()?(()=>{const up=upcomingFor(myCid());const rk=riskOf(myCid());return up.map(u=>`<div class="note" style="margin-top:16px">⏰ «${esc(u.mt.title)}» topşiriği muddatiga <b>${u.d}</b> kun qoldi — <a href="#mening">Hisobot berish</a></div>`).join('')+(rk.length?`<div class="note" style="background:var(--warnbg);color:#7a5600;margin-top:10px">⚠️ ${rk.map(esc).join(' • ')}</div>`:'')})():''}
   ${iniFeed(all)}
-  ${genderCard(all,m)}
-  ${ageCard(all,m)}
+  ${role.r==='mas'?genderCard(all,m)+ageCard(all,m):''}
   ${(()=>{const d=levelDist(all);const need=all.filter(c=>{const r=levelOf(c.id);return r.L.k==='boshl'&&r.count>0});
    return `<div class="card" style="margin-top:16px"><div class="row"><h2 style="margin:0">Maslahatçilar darajalari</h2><span class="sp"></span><span class="pill p-gray">${esc(scopeLabel())}</span></div>
    <div class="grid g4" style="margin-top:12px">${(()=>{const LP=pcts(d.map(x=>x.cnt));return d.map((l,li)=>`<div class="mini" style="background:${l.bg}"><span style="color:${l.c}">${l.i} ${l.n}</span><b>${l.cnt}</b> <span style="display:inline;color:var(--muted);font-size:13px">${LP[li]}%</span></div>`).join('')})()}</div>
    ${need.length&&role.r!=='mas'?`<div style="margin-top:12px"><b>🤝 Metodik yordam kerak (${need.length})</b><div class="row" style="margin-top:6px;gap:6px">${need.slice(0,12).map(c=>`<a href="#m-${esc(c.id)}" class="pill p-warn" style="text-decoration:none">${esc(c.fio)} • ${esc(c.tuman||'')}</a>`).join('')}${need.length>12?`<span class="pill p-gray">+${need.length-12}</span>`:''}</div></div>`:''}</div>`})()}
-  <div class="grid g21" style="margin-top:16px">
-    <div class="card"><div class="row"><h2>Sönggi yangiliklar va e'lonlar</h2><span class="sp"></span>${isAdmin()?'<button class="btn sm acc" id="addNews">+ Qöşiş</button>':''}</div>
-      <div class="grid g2"><div><div class="pill p-blue" style="margin-bottom:8px">Yangiliklar</div><div class="news">${yangi.map(nItem).join('')||'<div class="empty">Hozirça yangilik yöq</div>'}</div></div>
-      <div><div class="pill p-acc" style="margin-bottom:8px">E'lonlar</div><div class="news">${elon.map(nItem).join('')||'<div class="empty">Hozirça e\'lon yöq</div>'}</div></div></div></div>
+  <div class="grid" style="margin-top:16px">
     <div class="card"><h2>Oy yetakçilari</h2>${top.length?`<table>${top.map((x,i)=>`<tr><td><div class="rank r${i+1}">${i+1}</div></td><td><div class="row" style="gap:8px;flex-wrap:nowrap">${avatar(x.c.id,32)}<div>${pLink(x.c)}<div style="color:var(--muted);font-size:12px">${esc(x.c.maktab)} • ${esc(x.c.tuman||'')}</div></div></div></td><td class="n"><b>${x.v}</b></td></tr>`).join('')}</table>`:'<div class="empty">Bu oy hali baholanmagan</div>'}
       <h2 style="margin-top:18px">Oylik ball taqsimoti</h2>
       <div class="dist">${totals.length?dist.filter(d=>d.cnt).map(d=>`<i style="flex:${d.cnt};background:${d.c}" title="${d.n}: ${d.cnt}"></i>`).join(''):'<i style="flex:1;background:#ECE8F5"></i>'}</div>
@@ -775,9 +892,6 @@ function pageBosh(){
   <div class="card" style="margin-top:16px"><div class="row"><h2 style="margin:0">Monitoring topşiriqlari ijrosi — ${esc(t.label)}</h2><span class="sp"></span><a href="#vazifalar">Barça vazifalar →</a></div>
     ${mon.length?mon.map(x=>{const p=clampW(pct1(x.done,x.n));return `<div class="dir" style="grid-template-columns:1fr 140px 60px"><div><div class="t">${esc(x.title)}${x.deadline?` <span style="color:var(--muted);font-weight:500">• muddat ${esc(x.deadline)}</span>`:''}</div><div class="bar"><i style="width:${p}%;background:${lvl(p).c}"></i></div></div><div style="color:var(--muted);font-size:12px;text-align:right">${x.done} / ${x.n} bajardi</div><div class="p">${Math.round(p)}%</div></div>`}).join(''):'<div class="empty">Bu oy uçun qöşimça monitoring topşiriği berilmagan</div>'}
   </div>
-  ${(()=>{const allA=all.flatMap(c=>achOf(c.id).map(a=>({...a,cid:c.id})));const holders=new Set(allA.map(a=>a.cid)).size;const by=ACH_TYPES.map((t,i)=>({t,i,n:new Set(allA.filter(a=>a.type===t).map(a=>a.cid)).size})).filter(x=>x.n);
-   return `<div class="card" style="margin-top:16px"><div class="row"><h2 style="margin:0">Maslahatçilar yutuqlari va sertifikatlari</h2><span class="sp"></span><span class="pill p-acc">${holders} / ${all.length} nafarda yutuq bor</span></div>
-   ${by.length?`<div class="grid g4" style="margin-top:12px">${by.map(x=>`<div class="ach"><div class="row" style="gap:10px"><div class="ai">${ACH_ICON[x.i]}</div><div><b style="font-size:20px">${x.n}</b><div class="d">${esc(x.t)}</div></div></div></div>`).join('')}</div>`:'<div class="empty">Maslahatçilar hali yutuq kiritmagan</div>'}</div>`})()}
   <div class="grid g2" style="margin-top:16px">
     <div class="card"><h2>Yönalişlar böyiça maslahatçilar statistikasi</h2><p class="sub" style="margin:-6px 0 6px">Bajarilganlik darajasi (olingan ball / maksimal ball) va kiritilgan işlar soni, ${esc(t.label)}</p>
       ${dirStats.map((d,i)=>`<div class="dir" style="grid-template-columns:28px 1fr 60px 60px"><div class="k">${i+1}</div><div><div class="t">${esc(d.d)} <span style="color:var(--muted);font-weight:500">• ${t.criteria[i].max} ball</span></div><div class="bar"><i style="width:${d.pct??0}%;background:${d.pct==null?'#ECE8F5':lvl(d.pct).c}"></i></div></div><div style="text-align:right;color:var(--muted);font-size:12px">${d.w} iş</div><div class="p">${d.pct==null?'—':Math.round(d.pct)+'%'}</div></div>`).join('')}</div>
@@ -888,7 +1002,7 @@ function pageProfil(cid){
   ${levelCard(cid)}${caseList(cid)}
   <div class="card" style="margin-top:16px"><h2>12 oylik dinamika</h2><div class="mchart">${MONTHS.map((mm,i)=>`<div class="c"><b>${y.vals[i]??''}</b><i class="${mm.key===m?'cur':''}" style="height:${(y.vals[i]||0)*1.3}px"></i><span>${mm.short}</span></div>`).join('')}</div></div>
   <div class="card" style="margin-top:16px"><div class="row"><h2 style="margin:0">Yutuqlar va sertifikatlar</h2><span class="sp"></span>${own?'<button class="btn acc" id="addAch">+ Yutuq qöşiş</button>':''}</div>
-   ${ach.length?`<div class="grid g3" style="margin-top:12px">${ach.map(a=>{const ti=Math.max(0,ACH_TYPES.indexOf(a.type));return `<div class="ach"><div class="row" style="gap:10px;align-items:flex-start"><div class="ai">${ACH_ICON[ti]}</div><div style="flex:1;min-width:0"><div class="pill p-blue" style="font-size:10.5px">${esc(a.type)}</div><b style="display:block;margin-top:4px">${esc(a.title)}</b>${a.level?`<div class="lv">Daraja / natija: <b>${esc(a.level)}</b></div>`:''}<div class="d">${esc(a.issuer||'')}${a.date?' • '+esc(a.date):''}${a.until?' • amal qiladi: '+esc(a.until):''}</div>${a.link&&/^https?:\/\//i.test(a.link)?`<a href="${esc(a.link)}" target="_blank" rel="noopener" style="font-size:12px">🔗 Sertifikatni körish</a>`:''}
+   ${ach.length?`<div class="grid g3" style="margin-top:12px">${ach.map(a=>{const ti=Math.max(0,ACH_TYPES.indexOf(a.type));return `<div class="ach"><div class="row" style="gap:10px;align-items:flex-start"><div class="ai">${ACH_ICON[ti]}</div><div style="flex:1;min-width:0"><div class="pill p-blue" style="font-size:10.5px">${esc(a.type)}</div><b style="display:block;margin-top:4px">${esc(a.title)}</b>${a.level?`<div class="lv">Daraja / natija: <b>${esc(a.level)}</b></div>`:''}<div class="d">${esc(a.issuer||'')}${a.date?' • '+esc(a.date):''}${a.until?' • amal qiladi: '+esc(a.until):''}</div>${a.link&&/^https?:\/\//i.test(a.link)?`<a href="${esc(a.link)}" target="_blank" rel="noopener" style="font-size:12px">🔗 Sertifikatni körish</a>`:''}${a.file?`<div class="evl" style="margin-top:4px">${evList([a.file])}</div>`:''}
    <div style="margin-top:6px">${isVerified(a.id)?'<span class="pill p-ok" style="font-size:10.5px">✔ Tasdiqlangan</span>':'<span class="pill p-gray" style="font-size:10.5px">Tasdiqlanmagan</span>'} <span style="font-size:11px;color:var(--muted)">+${achPoints(a)} ball</span>
    ${canScore()?`<button class="btn sm ${isVerified(a.id)?'ghost':''}" style="margin-left:4px;padding:3px 8px" data-verify="${esc(a.id)}" data-cid="${esc(cid)}">${isVerified(a.id)?'Bekor qiliş':'Tasdiqlaş'}</button>`:''}</div></div>${own?`<button class="btn sm red" data-delach="${esc(a.id)}">×</button>`:''}</div></div>`}).join('')}</div>`:`<div class="empty">${own?'Menejerlik, til sertifikatlari, malaka oşiriş, tanlov ğolibligi va boşqa yutuqlaringizni qöşing':'Yutuqlar hali kiritilmagan'}</div>`}
   </div>
@@ -913,10 +1027,13 @@ function achForm(){
    <label>Daraja / ball / örin<br><input name="level" style="width:100%" placeholder="B2, 7.0, 1-örin…"></label>
    <label>Olingan sana<br><input type="date" name="date" style="width:100%"></label>
    <label>Amal qiliş muddati (ixtiyoriy)<br><input type="date" name="until" style="width:100%"></label></div>
-   <label>Sertifikat havolasi (Drive, Telegram va h.k.)<br><input type="url" name="link" placeholder="https://…" style="width:100%"></label>
+   <div><label class="btn sm acc evbtn">📎 Sertifikat / diplom faylini yuklaş (PDF, JPG, PNG)<input type="file" id="achFile" accept=".pdf,.jpg,.jpeg,.png" hidden></label> <span id="achFn" style="font-size:12.5px;color:var(--muted)"></span></div>
+   <label>yoki havola (Drive, Telegram va h.k.)<br><input type="url" name="link" placeholder="https://…" style="width:100%"></label>
    <div class="row"><button class="btn">Saqlaş</button><button type="button" class="btn ghost" onclick="closeModal()">Bekor qiliş</button></div></form>`);
+  let afile=null;
+  $('#achFile').onchange=async()=>{const x=$('#achFile').files[0];if(!x)return;$('#achFn').textContent='⏳ yuklanmoqda…';try{afile=await uploadEvidence(x);$('#achFn').textContent='✔ '+afile.name}catch(err){afile=null;$('#achFn').textContent='';toast(err.message||'Yuklab bölmadi')}};
   $('#af').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
-    const a={id:Store.newId('a'),type:f.type,title:f.title.trim(),issuer:f.issuer.trim(),level:f.level.trim(),date:f.date,until:f.until,link:f.link.trim()};
+    const a={id:Store.newId('a'),type:f.type,title:f.title.trim(),issuer:f.issuer.trim(),level:f.level.trim(),date:f.date,until:f.until,link:f.link.trim()};if(afile)a.file=afile;
     try{await saveMine({ach:[...achOf(myCid()),a]});closeModal();toast("Yutuq qöşildi")}catch(e){}};
 }
 
@@ -1337,13 +1454,15 @@ function render(){
   const p=page(); const app=$('#app');
   const active=document.activeElement; if(active&&active.classList&&active.classList.contains('sc'))return;
   if($('#modal').classList.contains('on')&&$('#modal').contains(active))return;
-  let h=p==='profil'?pageProfil(location.hash.slice(3)):{akademiya:pageAkademiya,nomzod:pageNomzod,kundalik:pageKundalik,qollanma:pageQollanma,rivoj:pageRivoj,reja:pageReja,xodimlar:pageXodimlar,tahlil:pageTahlil,tajriba:pageTajriba,bosh:pageBosh,vazifalar:pageVazifalar,baholash:pageBaholash,reyting:pageReyting,maslahatchilar:pageMaslahatchilar,mening:pageMening}[p]();
+  let h=p==='profil'?pageProfil(location.hash.slice(3)):{akademiya:pageAkademiya,nomzod:pageNomzod,kundalik:pageKundalik,qollanma:pageQollanma,rivoj:pageRivoj,reja:pageReja,xodimlar:pageXodimlar,tahlil:pageTahlil,tajriba:pageTajriba,bosh:pageBosh,vazifalar:pageVazifalar,baholash:pageBaholash,reyting:pageReyting,maslahatchilar:pageMaslahatchilar,mening:pageMening,resurs:pageResurs,vosita:pageVosita}[p]();
   { const db=document.getElementById('demoBar'); if(db)db.style.display=Store.mode==='local'?'':'none'; }
   if(Store.readOnly)h=`<div class="note">Sizda faqat körish huquqi bor — özgarişlar saqlanmaydi.</div>`+h;
-  app.innerHTML=h+'<button class="help-fab" id="helpFab" title="Yordam va savol-javob">?</button>';
-  bindMonthTabs('mt'); bindRegion();
+  app.innerHTML=h+fbWidget(p)+'<button class="ai-fab" id="aiFab" title="Maslahatçi AI yordamçi">✨ AI</button><button class="help-fab" id="helpFab" title="Yordam va savol-javob">?</button>';
+  bindMonthTabs('mt'); bindRegion(); bindResurs(); bindVosita(); bindFb(); {const af=$('#aiFab');if(af)af.onclick=aiPanel;}
   document.querySelectorAll('[data-r]').forEach(el=>el.onclick=()=>{view.rtab=el.dataset.r;render()});
   const an=$('#addNews'); if(an)an.onclick=newsForm;
+  document.querySelectorAll('[data-newsopen]').forEach(b=>b.onclick=()=>newsOpen(b.dataset.newsopen));
+  const na=$('#newsAll'); if(na)na.onclick=()=>{view.newsAll=!view.newsAll;render()};
   document.querySelectorAll('[data-delnews]').forEach(b=>b.onclick=()=>confirmBox("Bu yozuv öçirilsinmi?",()=>Store.del('news',b.dataset.delnews)));
   // vazifalar
   const st=$('#saveTask'); if(st)st.onclick=async()=>{const t=task(view.month);const crit=t.criteria.map((c,i)=>({n:$(`[data-cn="${i}"]`).value.trim(),ev:$(`[data-ce="${i}"]`).value.trim(),max:Number($(`[data-cm="${i}"]`).value)||0,aid:($(`[data-ca="${i}"]`)||{}).value||''}));
@@ -1684,6 +1803,387 @@ function bindReja(){
 
 /* ---------- Bosh sahifa: TZ 4.1 körsatkiçlari ---------- */
 function monthStAgg(list,m){const a={reja:0,bajar:0,topsh:0,tekshiruv:0,qayta:0,ok:0,kech:0,rad:0};list.forEach(c=>taskKeys(m).filter(k=>k.req).forEach(k=>a[keyStatus(c.id,m,k)]++));return a}
+
+/* ---------- Umumiy statistika (yangi körinişdagi panel) ---------- */
+const OVI={
+ sch:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 12.5h8M8 16h8"/></svg>',
+ doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 14 2 2 4-4"/></svg>',
+ ppl:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 5.2a3 3 0 0 1 0 5.6M17.5 14.2A5.5 5.5 0 0 1 20.5 19"/></svg>',
+ bld:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="1.5"/><path d="M9.5 7h1M13.5 7h1M9.5 11h1M13.5 11h1M9.5 15h1M13.5 15h1"/></svg>',
+ cap:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v5"/></svg>',
+ usr:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>',
+ pie:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/></svg>'};
+const nf=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u2009');
+function statsOverview(all){
+  const f=scopeFilter(); const vac=vacOf(f); const sch=schoolsOf(all,vac);
+  const inScope=c=>(!f.vil||c.vil===f.vil)&&(!f.tum||c.tum===f.tum);
+  const cand=(S.cand||[]).filter(c=>c.fio&&inScope(c)); const zax=cand.filter(c=>{const s=candSt(c.id);return s&&s.st==='zaxira'});
+  const yangi=all.filter(c=>c.ishSana&&(Date.now()-new Date(c.ishSana))/864e5<=365).length;
+  const growth=all.length&&yangi&&all.length>yangi?Math.round(yangi/(all.length-yangi)*1000)/10:null;
+  const card=(ic,bg,col,l,v,sfx,extra)=>{const [k,h]=ic.split(' ');return `<div class="ovc ${h||''}"><div class="ic" style="background:${bg};color:${col}">${OVI[k]}</div><div style="min-width:0"><div class="l">${l}</div><div class="v">${v}${sfx?`<small>${sfx}</small>`:''}${extra||''}</div></div></div>`};
+  const top=`<div class="ov5">
+   ${card('sch','#E3ECFD','#3D6FD9','Jami maktablar soni',nf(sch),'')}
+   ${card('doc','#FDE7E7','#D9534F','Kelib tuşgan arizalar soni',nf(cand.length),'ta')}
+   ${card('ppl hl','#EEE8FA','#7B57D1','Jami maslahatçilar soni',nf(all.length),'',growth!=null?`<span class="up">↑ +${growth}%</span>`:'')}
+   ${card('bld','#FDF1D6','#D9931A','Vakant maktablar',nf(vac.length),'ta')}
+   ${card('cap','#E0F6EA','#1F9D5B','Zaxira nomzodlar',nf(zax.length),'nafar')}
+  </div>`;
+  // Yoş
+  const AC=['#C4B5FD','#4A3F6B','#C084FC','#8B7FD1','#E2B6F7'];
+  const groups=ageCats().map((a,i)=>({...a,c:AC[i%AC.length],n:a.n,cnt:all.filter(c=>(ageCat(c)||{}).k===a.k).length}));
+  const known=groups.reduce((s,g)=>s+g.cnt,0);
+  const gp=groups.map(g=>known?g.cnt/known*100:0); const mx=Math.max(60,Math.ceil(Math.max(0,...gp)/20)*20);
+  const ageHtml=`<div class="card"><div class="ovh"><div class="ic">${OVI.usr}</div><div><h2>Demografik va yoş kesimi tahlili</h2><div class="s">Maktab maslahatçilarining yoş toifalari böyiça taqsimoti${known<all.length?` · ${all.length-known} nafarning yoşi kiritilmagan`:''}</div></div></div>
+   <div class="vbars"><div class="yax">${[4,3,2,1,0].map(k=>`<span>${Math.round(mx/4*k)}%</span>`).join('')}</div>
+   ${groups.map((g,i)=>`<div class="b" title="${esc(g.n)}: ${g.cnt} nafar"><b>${known?gp[i].toFixed(1):'0'}%</b><i style="height:${gp[i]/mx*100}%;background:${g.c}"></i></div>`).join('')}</div>
+   <div class="vlbl">${groups.map(g=>`<span style="width:22%;text-align:center">${esc(g.n)}</span>`).join('')}</div>
+   <div class="lg" style="justify-content:center;margin-top:12px">${groups.map(g=>`<span><i style="background:${g.c}"></i>${esc(g.n)} · ${g.cnt}</span>`).join('')}</div></div>`;
+  // Gender
+  const ay=all.filter(c=>genderOf(c)==='ayol').length, er=all.filter(c=>genderOf(c)==='erkak').length, gt=ay+er;
+  const GP=pcts([ay,er]); const R=58,C=2*Math.PI*R, la=gt?ay/gt*C:0;
+  const donut=`<svg viewBox="0 0 160 160" style="width:170px;height:170px"><circle cx="80" cy="80" r="${R}" fill="none" stroke="${gt?'#3A2F5C':'#EFEBF7'}" stroke-width="22"/>${gt?`<circle cx="80" cy="80" r="${R}" fill="none" stroke="#B8A9F5" stroke-width="22" stroke-dasharray="${la} ${C-la}" transform="rotate(-90 80 80)"/>`:''}
+   <text x="80" y="80" text-anchor="middle" style="font:800 22px Manrope,sans-serif;fill:var(--ink)">${nf(all.length)}</text><text x="80" y="98" text-anchor="middle" style="font:600 11px Manrope,sans-serif;fill:var(--muted)">jami</text></svg>`;
+  // OTM
+  const E=[['Bakalavr',/bakalavr/i,'#A78BFA'],['Magistratura',/magistr/i,'#06B6D4'],['PhD / DSc',/phd|dsc|doktor|fan nomzodi/i,'#F59E0B'],["Örta maxsus",/örta|o'rta|orta/i,'#94A3B8']];
+  const ec=E.map(([n,re,c])=>({n,c,cnt:all.filter(x=>re.test(x.malumot||'')).length}));
+  const eTot=all.filter(x=>x.malumot).length; const EP=pcts(ec.map(x=>x.cnt));
+  const eduHtml=`<div class="edu"><div style="font-size:12.5px;color:var(--muted);font-weight:600;margin-bottom:4px">Ma'lumot darajalari</div>
+   ${ec.map((x,i)=>`<div class="r"><div class="row"><span style="flex:1">${x.n}</span><span>${eTot?EP[i]:0}%</span></div><div class="tr"><i style="width:${eTot?EP[i]:0}%;background:${x.c}"></i></div></div>`).join('')}
+   ${eTot<all.length?`<div class="mode" style="opacity:1;color:var(--muted)">${all.length-eTot} nafarning ma'lumoti kiritilmagan</div>`:''}</div>`;
+  const gHtml=`<div class="card"><div class="ovh"><div class="ic">${OVI.pie}</div><div><h2>Gender va OTM darajasi taqsimoti</h2></div></div>
+   <div class="grid g2" style="align-items:center;margin-top:8px"><div><div style="font-size:12.5px;color:var(--muted);font-weight:600">Gender balansi</div>
+    <div class="row" style="gap:14px;flex-wrap:nowrap;justify-content:center">${donut}<div class="lg" style="flex-direction:column;align-items:flex-start;gap:6px"><span><i style="background:#B8A9F5"></i>Ayollar</span><span><i style="background:#3A2F5C"></i>Erkaklar</span></div></div>
+    <div class="lg" style="justify-content:center"><span><i style="background:#B8A9F5"></i>Ayollar (${GP[0]}%) · ${ay}</span><span><i style="background:#3A2F5C"></i>Erkaklar (${GP[1]}%) · ${er}</span></div>
+    ${all.length>gt?`<div class="mode" style="opacity:1;color:var(--muted);text-align:center">${all.length-gt} nafarning jinsi körsatilmagan</div>`:''}</div>
+   ${eduHtml}</div></div>`;
+  return top+`<div class="grid g2" style="margin-bottom:16px">${ageHtml}${gHtml}</div>`;
+}
+
+/* ---------- Fayl manbasi (rasm körsatiş uçun) ---------- */
+const isImg=f=>f&&['jpg','jpeg','png'].includes(f.ext)&&!f.wrap;
+const fileSrc=f=>f.data||('/_blob/'+encodeURIComponent(f.id));
+/* ---------- Maslahatçilar portfoliosi (bosh sahifa) ---------- */
+const ACH_COL=['#491F9D','#3D6FD9','#0EA5A4','#7B57D1','#E0A100','#E05A9C','#1F8A5B','#8A7F9E'];
+function portfolioCard(all){
+  const A=all.flatMap(c=>achOf(c.id).map(a=>({...a,c}))).sort((x,y)=>String(y.date||'').localeCompare(String(x.date||'')));
+  const holders=new Set(A.map(a=>a.c.id)).size, ver=A.filter(a=>isVerified(a.id)).length;
+  const of=ts=>A.filter(a=>ts.includes(a.type));
+  const til=of(['Til sertifikati']), men=of(['Menejerlik sertifikati']), ser=of(['Malaka oşiriş','Kasbiy / pedagogik sertifikat']), gol=of(['Tanlov yoki olimpiada ğolibi','Mukofot / taqdirlaş']);
+  const ppl=a=>new Set(a.map(x=>x.c.id)).size;
+  const tilLv=(()=>{const L={};til.forEach(a=>{const l=String(a.level||'').toUpperCase().replace(',','.');const nm=(l.match(/\d+(\.\d+)?/)||[])[0];const n=nm?parseFloat(nm):NaN;const ok=n>=1&&n<=9;const k=/C1|C2/.test(l)||(ok&&n>=7)?'C1+':/B2/.test(l)||(ok&&n>=5.5)?'B2':'B1/boşqa';L[k]=(L[k]||0)+1});return Object.entries(L).map(([k,v])=>k+': '+v).join(' · ')})();
+  const tile=(em,bg,col,n,t,s)=>`<div class="tile"><div class="em" style="background:${bg}">${em}</div><div class="n" style="color:${col}">${n}<small>ta</small></div><div class="t">${t}</div><div class="s">${s}</div><div class="bg">${em}</div></div>`;
+  const cnt={};A.forEach(a=>cnt[a.c.id]=(cnt[a.c.id]||0)+1);
+  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([id,n])=>({c:all.find(x=>x.id===id),n}));
+  const recent=A.slice(0,12);
+  const mine=role.r==='mas';
+  return `<div class="sec"><div><div class="e">Yutuqlar vitrinasi</div><h2>🏅 Maslahatçilar portfoliosi</h2></div><span class="sp"></span>${mine?'<a href="#mening" class="btn acc">+ Yutuğimni yuklaş</a>':`<span class="pill p-gray">${esc(scopeLabel())}</span>`}</div>
+  <div class="pf rise">
+   <div class="hero"><div style="font-size:12px;font-weight:700;letter-spacing:1px;opacity:.8;text-transform:uppercase">Jami yutuq va sertifikatlar</div>
+    <div style="font-size:15px;opacity:.9;margin-top:6px;max-width:320px">Maslahatçilar öz sahifasi orqali sertifikat, diplom va ğoliblik hujjatlarini yuklaydi — tuman mutaxassisi tasdiqlaydi.</div>
+    <div class="big">${A.length}<small>ta yutuq</small></div>
+    <div class="chips"><span class="chip">👤 ${holders} / ${all.length} nafar maslahatçida</span><span class="chip">✔ ${ver} ta tasdiqlangan</span>${A.length-ver?`<span class="chip">⏳ ${A.length-ver} ta kutilmoqda</span>`:''}</div></div>
+   ${tile('🌐','#E3ECFD','#3D6FD9',til.length,'Til sertifikatlari',`${ppl(til)} nafarda${tilLv?' · '+tilLv:''}`)}
+   ${tile('🎓','#EEE8FA','#491F9D',men.length,'Menejerlik sertifikati',`${ppl(men)} nafar maslahatçida`)}
+   ${tile('📜','#E0F6F4','#0E8F8E',ser.length,'Malaka va kasbiy sertifikatlar',`${ppl(ser)} nafar maslahatçida`)}
+   ${tile('🏆','#FDF1D6','#C98500',gol.length,'Tanlov ğoliblari va mukofotlar',`${ppl(gol)} nafar maslahatçida`)}
+   <div class="panel wide"><div class="row"><h3>✨ Sönggi yuklangan yutuqlar</h3><span class="sp"></span><span style="font-size:12px;color:var(--muted)">${recent.length?'yon tomonga suring →':''}</span></div>
+    ${recent.length?`<div class="rcnt">${recent.map(a=>{const ti=Math.max(0,ACH_TYPES.indexOf(a.type));return `<a class="rc" href="#m-${esc(a.c.id)}"><span class="ty" style="background:${ACH_COL[ti]}">${ACH_ICON[ti]} ${esc(a.type)}</span><b class="ti">${esc(a.title)}</b>${a.level?`<div class="rlv">${esc(a.level)}</div>`:''}<div style="font-size:11.5px;color:var(--muted);margin-top:2px">${esc(a.issuer||'')}${a.date?' · '+esc(a.date):''}</div><div class="who">${avatar(a.c.id,26)}<span style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"><b style="color:var(--ink)">${esc(a.c.fio)}</b><br>${esc(a.c.tuman||'')}</span>${isVerified(a.id)?'<span title="Tasdiqlangan" style="color:#1F8A5B">✔</span>':''}</div></a>`}).join('')}</div>`:`<div class="empty">${mine?'Birinçi yutuğingizni «Mening sahifam» orqali yuklang':'Maslahatçilar hali yutuq yuklamagan'}</div>`}</div>
+   <div class="panel tops"><h3>🥇 Eng köp yutuqli</h3>${top.length?top.map((x,i)=>`<div class="r"><div class="rank r${i+1}">${i+1}</div>${avatar(x.c.id,30)}<div style="min-width:0">${pLink(x.c)}<div style="font-size:11.5px;color:var(--muted)">${esc(x.c.tuman||'')}</div></div><span class="cnt">${x.n}</span></div>`).join(''):'<div class="empty">Hozirça yöq</div>'}</div>
+  </div>`;
+}
+/* ---------- Yangiliklar (kartalar) ---------- */
+const NCAT={yangilik:['Yangiliklar','🧭','#3D6FD9'],tadbir:['Tadbirlar','📅','#491F9D'],trening:['Treninglar','⚡','#F08C1A'],elon:["E'lonlar",'📢','#1F8A5B'],foto:['Fotogalereya','🖼','#7B57D1'],mavsum:['Mavsumiy','⭐','#E0A100']};
+const ncat=n=>NCAT[n.kind]||NCAT.yangilik;
+const nCover=n=>n.cover&&(n.cover.data||n.cover.id)?n.cover:(n.files||[]).find(isImg);
+function fmtND(d){if(!d)return '';const x=String(d).split('-');return x.length===3?x[2]+'.'+x[1]+'.'+x[0]:d}
+function newsSection(){
+  const news=newsVisible().slice().sort((a,b)=>(b.pinned?1:0)-(a.pinned?1:0)||String(b.date).localeCompare(String(a.date)));
+  const list=view.newsAll?news:news.slice(0,6);
+  const card=n=>{const k=ncat(n),cv=nCover(n);return `<div class="nwc"><div class="cv">${cv?`<img src="${esc(fileSrc(cv))}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'${k[1]}'}))">`:`<div class="ph" style="background:linear-gradient(135deg,${k[2]}22,${k[2]}55)">${k[1]}</div>`}<span class="cat" style="background:${k[2]}">${k[1]} ${k[0]}</span>${n.pinned?'<span class="pin">📌 Muhim</span>':''}</div>
+    <div class="mt">📅 ${esc(fmtND(n.date))}${n.until?` <span style="margin-left:auto">⏳ ${esc(fmtND(n.until))} gaça</span>`:''}${(n.files||[]).length?`<span style="margin-left:auto">📎 ${(n.files||[]).length}</span>`:''}</div>
+    <h3>${esc(n.title)}</h3><p>${esc(n.body)}</p>
+    <div class="row" style="gap:6px;flex-wrap:nowrap"><button class="go" data-newsopen="${esc(n.id)}">Batafsil öqiş ›</button>${isAdmin()?`<button class="btn sm red" data-delnews="${n.id}" title="Öçiriş">🗑</button>`:''}</div></div>`};
+  return `<div class="sec" style="margin-top:6px"><div><div class="e">Markaz hayotidan</div><h2 style="font-size:32px">Yangiliklar</h2></div><span class="sp"></span>${isAdmin()?'<button class="btn acc" id="addNews">+ Qöşiş</button>':''}${news.length>6?`<button class="nwbtn" id="newsAll">${view.newsAll?'Yiğiş':'Batafsil'} ›</button>`:''}</div>
+   ${list.length?`<div class="nwg rise">${list.map(card).join('')}</div>`:'<div class="card empty">Hozirça yangilik yöq</div>'}`;
+}
+function newsOpen(id){const n=S.news.find(x=>x.id===id);if(!n)return;const k=ncat(n),cv=nCover(n);
+  openModal(`${cv?`<img src="${esc(fileSrc(cv))}" alt="" style="width:100%;max-height:340px;object-fit:cover;border-radius:12px;margin-bottom:12px">`:''}<span class="pill" style="background:${k[2]};color:#fff">${k[1]} ${k[0]}</span> <span style="color:var(--muted);font-size:12.5px;margin-left:6px">📅 ${esc(fmtND(n.date))}</span>
+   <h2 style="margin:10px 0">${esc(n.title)}</h2><div style="white-space:pre-wrap;line-height:1.6">${esc(n.body)}</div>
+   ${(n.files||[]).length?`<div class="evl" style="margin-top:12px">${evList(n.files)}</div>`:''}<div class="row" style="margin-top:16px"><button class="btn ghost" onclick="closeModal()">Yopiş</button></div>`);
+  bindEvOpen(document.getElementById('modalBody'))}
+
+/* ================= RESURSLAR: shablonlar + hujjatlar kutubxonasi ================= */
+const TPLS=[
+ {id:'yillik',ic:'🗓',cat:'Rejalaştiriş',t:"Maslahatçi dasturining yillik reja",d:"Öquv yili davomida yönalişlar böyiça tadbirlar, maqsadli guruh, muddat va kutilayotgan natija",
+  kv:[['Maktab',"32-maktab"],['Maslahatçi F.I.O.',"Rasulov Jasur"],["Öquv yili","2026–2027"]],
+  tb:{cols:['Oy','Yönaliş','Tadbir','Maqsadli guruh','Masul','Kutilayotgan natija'],rows:6,
+   ex:[['Sentabr','Kasbga yönaltiriş','9-sinflar uçun kasb tanlaş testi','9-A, 9-B (52 nafar)','Maslahatçi','Har bir öquvçining qiziqiş profili tuzilgan'],['Oktabr',"Öquvçilar kengaşi",'Kengaş saylovi va nizomni tasdiqlaş','5–11-sinflar','Maslahatçi, direktor örinbosari','Kengaş tarkibi tasdiqlangan'],['Noyabr','Tögaraklar','Tögarak bandligi monitoringi','Barça sinflar','Maslahatçi','Bandlik 70% dan oşgan'],['Dekabr','Ota-onalar bilan iş',"«Farzandim kasbi» uçrașuvi",'9–11-sinf ota-onalari','Maslahatçi, sinf rahbarlari','80+ ota-ona qatnaşgan']]}},
+ {id:'dars',ic:'📗',cat:'Tadbir',t:"Dars (sinf soati) işlanmasi va natija hisoboti",d:"Maqsad, borişi, qatnaşçilar, oldin/keyin natija — reja va hisobot bir hujjatda",
+  kv:[['Mavzu',"Kasblar olami: men kim bölaman?"],['Sinf / qatnaşçilar',"8-B sinf, 28 nafar"],['Sana',"2026-11-14"],['Maqsad',"Öquvçilar kamida 5 ta kasbni va ularning talablarini aytib bera oladi"],['Borişi (asosiy bosqiçlar)',"1) Kiriş savoli 2) Kasblar xaritasi mașqi 3) Juftlikda muhokama 4) Xulosa"],['Oldin (bilim/könikma), %',"35%"],['Keyin, %',"78%"],['Xulosa va keyingi qadam',"Kasb tanlaşda ota-ona fikri muhimligi çiqdi — ota-onalar uçrașuviga taklif qilinadi"]]},
+ {id:'guruh',ic:'👥',cat:'Tadbir',t:"Kiçik guruh mașğuloti reja va hisoboti",d:"6–8 öquvçi bilan bir necha mașğulotlik dastur: maqsad, mezon, natija",
+  kv:[['Guruh mavzusi',"Imtihon xavotirini boşqariş"],['Tanlaş mezoni',"Ankietada xavotir darajasi yuqori çiqqan 10-sinf öquvçilari"],['Qatnaşçilar soni',"8 nafar"],['Mașğulotlar soni va davomiyligi',"4 ta × 40 daqiqa"],['Oldin (sörovnoma), ball',"Örtaça 3,8 / 5"],['Keyin, ball',"Örtaça 2,4 / 5"],['Xulosa',"Xavotir sezilarli pasaydi, 2 öquvçi yakka suhbatga yönaltirildi"]]},
+ {id:'kelişuv',ic:'🤝',cat:'Boşqaruv',t:"Direktor bilan yillik kelişuv",d:"Maslahatçining vazifalari, vaqt taqsimoti, xona va resurslar böyiça maktab rahbariyati bilan kelişuv",
+  kv:[['Maktab / direktor',"32-maktab, ____________"],["Ustuvor maqsadlar (3 ta)","1) 9-sinflarning 100% kasb profili 2) Öquvçilar kengaşi har oy yiğiladi 3) Tögarak bandligi 75%"],["Vaqt taqsimoti","Vaqtning kamida 80% i öquvçilarga xizmat; maslahatçiga oid bölmagan işlar 20% dan oşmaydi"],["Haftalik ochiq soatlar","Duşanba–Juma 14:00–16:00"],["Kerakli resurslar","Alohida xona, kompyuter, internet, testlar to'plami"],["Hisobot şakli va muddati","Har oy oxirida platformada"],['Imzolar',"Direktor: ________   Maslahatçi: ________"]]},
+ {id:'kengaş',ic:'🏛',cat:'Kengaş',t:"Öquvçilar kengaşi yiğilişi kun tartibi va bayonnomasi",d:"365-son buyruq asosida kengaş yiğilişini tayyorlaş va qayd etiş",
+  kv:[['Yiğiliş sanasi va joyi',"2026-12-05, faollar zali"],['Qatnaşdi',"Kengaşning 15 a'zosidan 13 nafari, maslahatçi"],['Kun tartibi',"1) Noyabr hisobotlari 2) «Kitobxon sinf» tanlovi 3) Taklif qutisidagi murojaatlar"],['Qabul qilingan qarorlar',"Tanlov 20-dekabrda ötkaziladi; masul — madaniyat qömitasi"],['Keyingi yiğiliş',"2027-01-09"]]},
+ {id:'otaona',ic:'👪',cat:'Tadbir',t:"Ota-onalar bilan uçrașuv bayonnomasi",d:"Mavzu, qatnaşçilar, muhokama va kelişilgan qadamlar",
+  kv:[['Mavzu',"Farzandim kasbi: qayerdan boşlaymiz?"],['Qatnaşçilar',"9-sinf ota-onalari, 46 nafar"],['Muhokama qilindi',"Kasb tanlaş testi natijalari, kollej va OTM yönalişlari"],['Kelişildi',"Har bir öquvçi uçun yakka karyera suhbati ötkaziladi"]]},
+ {id:'karyera',ic:'🧭',cat:'Karyera',t:"Yakka karyera sessiyasi qaydnomasi",d:"Öquvçi bilan karyera suhbati: qiziqişlar, kuçli tomonlar, reja",
+  kv:[['Öquvçi (sinf)',"A.K., 10-A"],['Sana',"2026-12-02"],['Qiziqişlar',"Dasturlaş, matematika"],['Kuçli tomonlari',"Mantiqiy fikrlaş, sabr"],["Variantlar","Axborot texnologiyalari kolleji; TATU"],["Kelişilgan qadamlar","Olimpiadaga tayyorgarlik, IT tögarakka yoziliş"],['Keyingi uçrașuv',"2027-02"]]},
+ {id:'boslang',ic:'🚀',cat:'Rejalaştiriş',t:"Yangi maslahatçining 3 oylik boşlanğiç reja",d:"Işga kirgan maslahatçi uçun bosqiçma-bosqiç joriy qiliş reja",
+  tb:{cols:['Oy','Qadam','Muddat','Bajarildi'],rows:8,ex:[['1-oy','Direktor bilan yillik kelişuv','1-hafta','✔'],['1-oy','Xona va resurslarni tayyorlaş','2-hafta','✔'],['1-oy','Öquvçilar ehtiyojini örganiş sörovnomasi','4-hafta',''],['2-oy','Yillik reja tuziş va tasdiqlataş','6-hafta',''],['2-oy','Öquvçilar kengaşini şakllantiriş','8-hafta',''],['3-oy','Birinçi kiçik guruh dasturini boşlaş','10-hafta','']]}}
+];
+function tplHtml(tp,ex){
+  const cell=v=>`<td style="border:1px solid #999;padding:6px;vertical-align:top">${esc(v||'')}</td>`;
+  let b=`<h2 style="font-family:Arial;color:#2A1163">${esc(tp.t)}</h2><p style="font-family:Arial;color:#555">${esc(tp.d)}</p>`;
+  if(tp.kv)b+=`<table style="border-collapse:collapse;width:100%;font-family:Arial;font-size:11pt">${tp.kv.map(([k,v])=>`<tr><td style="border:1px solid #999;padding:6px;width:32%;background:#F1ECFB"><b>${esc(k)}</b></td>${cell(ex?v:'')}</tr>`).join('')}</table>`;
+  if(tp.tb){const r=ex?tp.tb.ex:Array.from({length:tp.tb.rows},()=>tp.tb.cols.map(()=>''));
+    b+=`<br><table style="border-collapse:collapse;width:100%;font-family:Arial;font-size:10.5pt"><tr>${tp.tb.cols.map(c=>`<th style="border:1px solid #999;padding:6px;background:#491F9D;color:#fff">${esc(c)}</th>`).join('')}</tr>${r.map(row=>`<tr>${row.map(v=>`<td style="border:1px solid #999;padding:6px;height:22px">${esc(v)}</td>`).join('')}</tr>`).join('')}</table>`}
+  b+=`<p style="font-family:Arial;font-size:9pt;color:#888;margin-top:18px">KELAJAK MONITORING — maktab maslahatçilari platformasi${ex?' · töldirilgan namuna':''}</p>`;
+  return `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>${esc(tp.t)}</title></head><body>${b}</body></html>`;
+}
+async function saveFile(name,data,type){
+  let dl=null;try{dl=(window.claude&&claude.use)?await claude.use('downloads'):null}catch(e){}
+  const blob=data instanceof Blob?data:new Blob(['\ufeff',data],{type:type||'application/msword'});
+  if(dl){try{await dl.save({filename:name,data:blob});toast('Saqlandi')}catch(e){if(e&&e.code!=='declined')toast('Saqlab bölmadi')}return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000);
+}
+const LIB_BUILTIN=[
+ {id:'b365',title:"Maktabgaça va maktab ta'limi vazirining 365-son buyruği",year:'2026',cat:'Normativ hujjat',desc:"Öquvçilar kengaşi faoliyatini taşkil etiş töğrisida",path:'docs/365-son-buyruq.pdf',date:'2026-09-25'},
+ {id:'b365a1',title:"365-son buyruqqa 1-ilova",year:'2026',cat:'Normativ hujjat',desc:"Buyruq ilovasi",path:'docs/365-son-buyruq-1-ilova.pdf',date:'2026-09-25'},
+ {id:'b365a2',title:"365-son buyruqqa 2-ilova — Öquvçilar kengaşi Nizomi",year:'2026',cat:'Normativ hujjat',desc:"Kengaş tuzilişi, vakolatlari va işlaş tartibi",path:'docs/365-son-buyruq-2-ilova-Kengash-Nizomi.pdf',date:'2026-09-25'}
+];
+const LIB_CATS=['Normativ hujjat',"Qöllanma",'Tadqiqot / hisobot','Taqdimot','Video / vebinar','Boşqa'];
+const LIB_IC={'Normativ hujjat':['⚖','#491F9D'],"Qöllanma":['📘','#3D6FD9'],'Tadqiqot / hisobot':['📊','#0E8F8E'],'Taqdimot':['🖥','#F08C1A'],'Video / vebinar':['🎬','#E05A9C'],'Boşqa':['📎','#8A7F9E']};
+function libItems(){const d=S.settings.find(x=>x.id==='lib');return [...((d&&d.items)||[]),...LIB_BUILTIN]}
+function pageResurs(){
+  const tab=view.rsTab||'tpl';
+  const tabs=[['tpl','🧩 Şablonlar'],['lib','📚 Hujjatlar kutubxonasi']];if(isAdmin())tabs.push(['fb','⭐ Sahifalar bahosi']);
+  let body='';
+  if(tab==='tpl'){
+    const cats=[...new Set(TPLS.map(t=>t.cat))];
+    body=`<p class="sub" style="margin-top:0">Har bir şablonning <b>böş nusxasi</b> va <b>töldirilgan namunasi</b> bor — Word'da oçiladi, öz maktabingizga moslab töldirasiz.</p>
+    ${cats.map(c=>`<div class="sec" style="margin-top:14px"><h2 style="font-size:18px">${esc(c)}</h2></div><div class="grid g3">${TPLS.filter(t=>t.cat===c).map(t=>`<div class="tile-t"><div class="row" style="gap:12px;align-items:flex-start;flex-wrap:nowrap"><div class="em">${t.ic}</div><div style="min-width:0"><b>${esc(t.t)}</b><div style="font-size:12.5px;color:var(--muted);margin-top:4px">${esc(t.d)}</div></div></div>
+      <div class="row" style="gap:8px;margin-top:12px"><button class="btn sm" data-tpl="${t.id}|0">⬇ Böş şablon</button><button class="btn sm ghost" data-tpl="${t.id}|1">👁 Namuna</button></div></div>`).join('')}</div>`).join('')}`;
+  } else if(tab==='lib'){
+    const all=libItems();const years=[...new Set(all.map(x=>x.year).filter(Boolean))].sort().reverse();
+    const q=(view.lq||'').toLowerCase(),fy=view.ly||'',fc=view.lc||'';
+    const L=all.filter(x=>(!fy||x.year===fy)&&(!fc||x.cat===fc)&&(!q||(x.title+' '+(x.desc||'')).toLowerCase().includes(q))).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+    const per=6,pages=Math.max(1,Math.ceil(L.length/per)),pg=Math.min(view.lp||1,pages),sl=L.slice((pg-1)*per,pg*per);
+    body=`<div class="row" style="gap:8px;margin-bottom:14px"><select id="lY"><option value="">Barça yillar</option>${years.map(y=>`<option ${fy===y?'selected':''}>${y}</option>`).join('')}</select>
+      <select id="lC"><option value="">Barça turkumlar</option>${LIB_CATS.map(c=>`<option ${fc===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
+      <input id="lQ" placeholder="🔍 Nomi yoki mazmuni böyiça qidiriş" value="${esc(view.lq||'')}" style="flex:1;min-width:200px"><button class="btn" id="lGo">Qidiriş</button>${isAdmin()?'<button class="btn acc" id="lAdd">+ Hujjat qöşiş</button>':''}</div>
+     <div style="font-size:13px;color:var(--muted);margin-bottom:8px">Jami <b>${L.length}</b> ta · ${pg}/${pages}-sahifa</div>
+     ${sl.length?`<div class="libl">${sl.map(x=>{const ic=LIB_IC[x.cat]||LIB_IC['Boşqa'];return `<div class="libc"><div class="th" style="background:${x.thumb?'#EEE':`linear-gradient(140deg,${ic[1]},${ic[1]}AA)`}">${x.thumb?`<img src="${esc(fileSrc(x.thumb))}" alt="">`:`<span>${ic[0]}</span>`}${x.year?`<i>${esc(x.year)}</i>`:''}</div>
+       <div style="flex:1;min-width:0"><span class="pill p-gray" style="font-size:10.5px">${esc(x.cat||'')}</span><h3>${esc(x.title)}</h3>${x.desc?`<div style="font-size:12.5px;color:var(--muted)">${esc(x.desc)}</div>`:''}<div style="font-size:12px;color:var(--muted);margin-top:6px">📅 ${esc(fmtND(x.date||''))}</div></div>
+       <div class="acts">${x.path||x.file||x.link?`<button class="btn sm" data-libdl="${esc(x.id)}">⬇ Yuklab oliş</button><button class="btn sm ghost" data-libview="${esc(x.id)}">👁 Köriş</button>`:''}${isAdmin()&&!x.path?`<button class="btn sm red" data-libdel="${esc(x.id)}">🗑</button>`:''}</div></div>`}).join('')}</div>`:'<div class="card empty">Hech narsa topilmadi</div>'}
+     ${pages>1?`<div class="pgn"><button data-lp="1">«</button><button data-lp="${Math.max(1,pg-1)}">‹</button>${Array.from({length:pages},(_,i)=>`<button data-lp="${i+1}" class="${i+1===pg?'on':''}">${i+1}</button>`).join('')}<button data-lp="${Math.min(pages,pg+1)}">›</button><button data-lp="${pages}">»</button></div>`:''}`;
+  } else {
+    const agg={};(S.fb||[]).forEach(d=>Object.entries(d.p||{}).forEach(([k,v])=>{(agg[k]=agg[k]||[]).push(Number(v))}));
+    const rows=Object.entries(agg).map(([k,a])=>({k,n:a.length,avg:a.reduce((s,x)=>s+x,0)/a.length,d:[1,2,3,4,5].map(i=>a.filter(x=>x===i).length)})).sort((a,b)=>a.avg-b.avg);
+    body=`<p class="sub" style="margin-top:0">Foydalanuvçilar har sahifa ostidagi «Bu sahifa foydali böldimi?» savoliga bergan baholar (1 — umuman yöq, 5 — juda foydali). Eng past baholangan sahifalar yuqorida.</p>
+     <div class="card"><table><tr><th>Sahifa</th><th class="n">Baholar</th><th class="n">Örtaça</th><th>Taqsimot (1→5)</th></tr>${rows.map(r=>`<tr><td>${esc(PAGE_NAMES[r.k]||r.k)}</td><td class="n">${r.n}</td><td class="n"><b>${r.avg.toFixed(1)}</b></td><td><div class="dist" style="height:10px;max-width:260px">${r.d.map((c,i)=>c?`<i style="flex:${c};background:${['#D9534F','#F08C1A','#E0A100','#3D6FD9','#1F8A5B'][i]}" title="${i+1}: ${c}"></i>`:'').join('')}</div></td></tr>`).join('')||'<tr><td colspan=4 class="empty">Hali baho berilmagan</td></tr>'}</table></div>`;
+  }
+  return `<div class="card rs-hero"><div style="font-size:12px;font-weight:800;letter-spacing:1px;opacity:.8">RESURSLAR MARKAZI</div><div style="font-size:27px;font-weight:800;margin-top:2px">Şablonlar va hujjatlar</div><div style="opacity:.88;margin-top:4px;max-width:640px">Maslahatçi işi uçun tayyor şablonlar, normativ hujjatlar, qöllanmalar va tadqiqotlar — bir joyda.</div>
+   <div class="row" style="gap:8px;margin-top:14px">${tabs.map(([k,n])=>`<button class="rs-tab ${tab===k?'on':''}" data-rstab="${k}">${n}</button>`).join('')}</div></div>${body}`;
+}
+function libForm(){
+  let file=null,thumb=null;
+  const draw=()=>{const keep=document.querySelector('#lf')?Object.fromEntries(new FormData($('#lf'))):{};
+   openModal(`<h2>Hujjat qöşiş</h2><form id="lf" class="grid" style="gap:10px"><label>Nomi *<br><input name="title" required value="${esc(keep.title||'')}" style="width:100%"></label>
+    <div class="grid g3" style="gap:10px"><label>Turkum<br><select name="cat" style="width:100%">${LIB_CATS.map(c=>`<option ${keep.cat===c?'selected':''}>${esc(c)}</option>`).join('')}</select></label><label>Yili<br><input name="year" value="${esc(keep.year||String(new Date().getFullYear()))}" style="width:100%"></label><label>Havola (ixtiyoriy)<br><input name="link" type="url" value="${esc(keep.link||'')}" style="width:100%" placeholder="https://…"></label></div>
+    <label>Qisqa tavsif<br><textarea name="desc">${esc(keep.desc||'')}</textarea></label>
+    <div class="row" style="gap:8px"><label class="btn sm acc evbtn">📎 ${file?'✔ '+esc(file.name):'Fayl (PDF, Word, Excel)'}<input type="file" id="lfF" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png" hidden></label><label class="btn sm ghost evbtn">🖼 ${thumb?'✔ Muqova':'Muqova rasmi'}<input type="file" id="lfT" accept=".jpg,.jpeg,.png" hidden></label><span id="lfP" style="font-size:12px;color:var(--brand)"></span></div>
+    <div class="row"><button class="btn">Saqlaş</button><button type="button" class="btn ghost" onclick="closeModal()">Bekor qiliş</button></div></form>`);
+   const up=(id,set)=>{$(id).onchange=async()=>{const f=$(id).files[0];if(!f)return;$('#lfP').textContent='⏳ yuklanmoqda…';try{set(await uploadEvidence(f))}catch(e){toast(e.message||'Yuklab bölmadi')}draw()}};
+   up('#lfF',v=>file=v);up('#lfT',v=>thumb=v);
+   $('#lf').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));if(!file&&!f.link){toast('Fayl yuklang yoki havola kiriting');return}
+     const d=S.settings.find(x=>x.id==='lib');const items=[{id:Store.newId('l'),title:f.title.trim(),cat:f.cat,year:f.year.trim(),desc:f.desc.trim(),link:f.link.trim(),file,thumb,date:todayStr()},...((d&&d.items)||[])];
+     try{await Store.set('settings','lib',{items});closeModal();toast("Hujjat qöşildi")}catch(x){}}};
+  draw();
+}
+async function libOpen(id,view){const x=libItems().find(i=>i.id===id);if(!x)return;
+  if(x.path){if(view){window.open(x.path,'_blank','noopener')}else{try{const b=await (await fetch(x.path)).blob();await saveFile(x.path.split('/').pop(),b)}catch(e){window.open(x.path,'_blank','noopener')}}return}
+  if(x.file){if(view&&!x.file.wrap&&(x.file.ext==='pdf'||isImg(x.file))){try{const b=x.file.data?await (await fetch(x.file.data)).blob():await (await fetch('/_blob/'+x.file.id)).blob();window.open(URL.createObjectURL(b),'_blank','noopener')}catch(e){toast("Oçib bölmadi")}}else openEvidence(x.file);return}
+  if(x.link&&/^https?:\/\//i.test(x.link))window.open(x.link,'_blank','noopener');
+}
+function bindResurs(){
+  document.querySelectorAll('[data-rstab]').forEach(b=>b.onclick=()=>{view.rsTab=b.dataset.rstab;render()});
+  document.querySelectorAll('[data-tpl]').forEach(b=>b.onclick=()=>{const [id,ex]=b.dataset.tpl.split('|');const tp=TPLS.find(t=>t.id===id);
+    if(ex==='1'){openModal(`<div style="max-height:70vh;overflow:auto">${tplHtml(tp,true).replace(/^[\s\S]*<body>|<\/body>[\s\S]*$/g,'')}</div><div class="row" style="margin-top:12px"><button class="btn" id="tplDl">⬇ Namunani yuklab oliş</button><button class="btn ghost" onclick="closeModal()">Yopiş</button></div>`);$('#tplDl').onclick=()=>saveFile(tp.t+' (namuna).doc',tplHtml(tp,true))}
+    else saveFile(tp.t+'.doc',tplHtml(tp,false))});
+  const g=()=>{view.lq=$('#lQ').value;view.ly=$('#lY').value;view.lc=$('#lC').value;view.lp=1;render()};
+  if($('#lGo')){$('#lGo').onclick=g;$('#lY').onchange=g;$('#lC').onchange=g;$('#lQ').onkeydown=e=>{if(e.key==='Enter')g()}}
+  if($('#lAdd'))$('#lAdd').onclick=libForm;
+  document.querySelectorAll('[data-lp]').forEach(b=>b.onclick=()=>{view.lp=+b.dataset.lp;render()});
+  document.querySelectorAll('[data-libdl]').forEach(b=>b.onclick=()=>libOpen(b.dataset.libdl,false));
+  document.querySelectorAll('[data-libview]').forEach(b=>b.onclick=()=>libOpen(b.dataset.libview,true));
+  document.querySelectorAll('[data-libdel]').forEach(b=>b.onclick=()=>confirmBox("Hujjat öçirilsinmi?",async()=>{const d=S.settings.find(x=>x.id==='lib');await Store.set('settings','lib',{items:((d&&d.items)||[]).filter(i=>i.id!==b.dataset.libdel)})}));
+}
+
+/* ================= VOSITALAR: maslahatçi asboblari ================= */
+const SESS_T=['Yakka karyera sessiyasi','Guruh karyera sessiyasi','Karyera ustaxonasi / trening','Dars (sinf soati)','Kiçik guruh mașğuloti','Ota-onalar bilan uçrașuv','Hamkor bilan tadbir (ekskursiya, mahorat darsi)'];
+const PART_T=['Korxona / taşkilot','OTM','Kollej / texnikum','Ota-onalar faollari','Mahalla','Davlat idorasi','NNT / jamoat taşkiloti'];
+const TIME_C=[['Öquvçi bilan yakka iş','#491F9D',1],['Sinf / guruh bilan iş','#7B57D1',1],['Ota-ona, öqituvçi bilan hamkorlik','#3D6FD9',1],['Reja, hujjat va hisobot','#0E8F8E',1],['Kengaş, tögarak, tadbirlar','#1F9D5B',1],['Maslahatçiga oid bölmagan işlar','#D9534F',0]];
+const COMP=[["Kasbiy bilim",["Maktab maslahatçisining vazifalari va normativ asoslarni bilaman","KPI mezonlari va dalil talablarini tuşunaman","Öquvçilar yoş psixologiyasini bilaman"]],
+ ["Karyera yönaltiriş",["Kasb tanlaş testlarini ötkazib, natijani tahlil qila olaman","Kollej, OTM va mehnat bozori haqida dolzarb ma'lumotga egaman","Öquvçi bilan individual karyera rejasi tuza olaman"]],
+ ["Psixologik-pedagogik yordam",["Yakka suhbatni xavfsiz va maxfiy ötkaza olaman","Kiçik guruh dasturini rejalab, natijasini ölçay olaman","Xavf guruhidagi öquvçini aniqlab, mutaxassisga yönaltira olaman"]],
+ ["Hamkorlik va boşqaruv",["Direktor va öqituvçilar bilan maqsadlarni kelişa olaman","Ota-onalarni tadbirlarga jalb qila olaman","Öquvçilar kengaşi işini taşkil eta olaman"]],
+ ["Raqamli savodxonlik",["Platformaga işlar va dalillarni öz vaqtida kiritaman","Ma'lumotlardan jadval va grafik tayyorlay olaman","Ijtimoiy tarmoq va OAV uçun material tayyorlay olaman"]]];
+const ROOM=['Alohida xona','Maxfiy suhbat uçun şart-şaroit','Kompyuter / noutbuk','Internet','Proyektor yoki ekran','Psixologik testlar töplami','Kasblar burçagi (stend)','Guruh mașğuloti uçun mebel','Printer'];
+const ONB=[['1-oy',['Direktor bilan yillik kelişuv imzolandi','Xona va resurslar tayyorlandi','Öquvçilar ehtiyoji sörovnomasi ötkazildi','Platformada profil va rasm töldirildi']],['2-oy',['Yillik reja tuzilib tasdiqlandi','Öquvçilar kengaşi şakllantirildi','Ota-onalar bilan birinçi uçrașuv','Akademiyada kiriş kursi tugatildi']],['3-oy',['Birinçi kiçik guruh dasturi boşlandi','Kamida 2 ta hamkor bilan kelişuv','Karyera sessiyalari jurnali yuritilmoqda','Kompetensiya böyiça özini baholaş ötkazildi']]];
+const myRep=()=>{const r=repOf(myCid());return r||{}};
+function compScore(v){return COMP.map((b,bi)=>{const xs=b[1].map((_,i)=>Number((v||[])[bi*3+i]||0)).filter(Boolean);return xs.length?xs.reduce((a,x)=>a+x,0)/xs.length:null})}
+function timeSum(h){const t=TIME_C.map((_,ci)=>(h||[]).reduce((a,d)=>a+Number((d||[])[ci]||0),0));const all=t.reduce((a,x)=>a+x,0);const srv=t.filter((_,i)=>TIME_C[i][2]).reduce((a,x)=>a+x,0);return {t,all,srv:all?srv/all*100:null}}
+function sessForm(edit){const R=myRep();const P=R.partners||[];const s=edit||{};
+  openModal(`<h2>${edit?'Yozuvni tahrirlaş':'Tadbir / sessiya qöşiş'}</h2><p class="sub" style="margin:-4px 0 10px">Reja va natija bir joyda: oldin/keyin ölçov tadbir samarasini körsatadi.</p><form id="sf" class="grid" style="gap:10px">
+   <div class="grid g3" style="gap:10px"><label>Turi<br><select name="type" style="width:100%">${SESS_T.map(t=>`<option ${s.type===t?'selected':''}>${t}</option>`).join('')}</select></label><label>Sana *<br><input type="date" name="date" required value="${esc(s.date||todayStr())}" style="width:100%"></label><label>Sinf(lar)<br><input name="cls" value="${esc(s.cls||'')}" placeholder="9-A, 9-B" style="width:100%"></label></div>
+   <div class="grid g3" style="gap:10px"><label>Qatnaşçilar soni *<br><input type="number" min="1" name="n" required value="${esc(s.n||'')}" style="width:100%"></label><label>Oldin, % (ixtiyoriy)<br><input type="number" min="0" max="100" name="pre" value="${esc(s.pre??'')}" style="width:100%"></label><label>Keyin, %<br><input type="number" min="0" max="100" name="post" value="${esc(s.post??'')}" style="width:100%"></label></div>
+   <label>Mavzu / maqsad *<br><input name="goal" required value="${esc(s.goal||'')}" style="width:100%" placeholder="Masalan: 9-sinflarga kasb tanlaş testi va natijalar muhokamasi"></label>
+   <label>Hamkor (ixtiyoriy)<br><select name="pid" style="width:100%"><option value="">—</option>${P.map(p=>`<option value="${esc(p.id)}" ${s.pid===p.id?'selected':''}>${esc(p.name)}</option>`).join('')}</select></label>
+   <label>Natija va keyingi qadam<br><textarea name="res">${esc(s.res||'')}</textarea></label>
+   <div class="row"><button class="btn">Saqlaş</button><button type="button" class="btn ghost" onclick="closeModal()">Bekor qiliş</button></div></form>`);
+  $('#sf').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));const num=v=>v===''?null:Number(v);
+   const row={id:s.id||Store.newId('s'),type:f.type,date:f.date,cls:f.cls.trim(),n:Number(f.n)||0,pre:num(f.pre),post:num(f.post),goal:f.goal.trim(),pid:f.pid,res:f.res.trim()};
+   const L=(myRep().sess||[]).filter(x=>x.id!==row.id);try{await saveMine({sess:[row,...L]});closeModal();toast('Saqlandi')}catch(x){}};
+}
+function partForm(){openModal(`<h2>Hamkor qöşiş</h2><form id="pf" class="grid" style="gap:10px"><label>Nomi *<br><input name="name" required style="width:100%" placeholder="«Artel» zavodi, TDPU, mahalla…"></label>
+  <div class="grid g3" style="gap:10px"><label>Turi<br><select name="type" style="width:100%">${PART_T.map(t=>`<option>${t}</option>`).join('')}</select></label><label>Aloqa şaxsi<br><input name="who" style="width:100%"></label><label>Telefon<br><input name="tel" style="width:100%"></label></div>
+  <label>Birgalikda nima qilindi / reja<br><textarea name="note"></textarea></label><div class="row"><button class="btn">Saqlaş</button><button type="button" class="btn ghost" onclick="closeModal()">Bekor qiliş</button></div></form>`);
+ $('#pf').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));const row={id:Store.newId('p'),name:f.name.trim(),type:f.type,who:f.who.trim(),tel:f.tel.trim(),note:f.note.trim(),date:todayStr()};
+  try{await saveMine({partners:[row,...(myRep().partners||[])]});closeModal();toast('Hamkor qöşildi')}catch(x){}}}
+function pageVosita(){
+  const tab=view.vtTab||'sess';const mine=role.r==='mas';
+  const tabs=[['sess','📒 Tadbir va sessiyalar'],['part','🤝 Hamkorlar'],['time','⏱ Vaqt taqsimoti'],['comp','🎯 Özini baholaş'],['room','🚪 Maslahat xonasi'],['onb','🚀 Boşlanğiç reja']];
+  const hero=`<div class="card rs-hero" style="background:linear-gradient(120deg,#0b3b4a,#0E8F8E 55%,#3BB8A8)"><div style="font-size:12px;font-weight:800;letter-spacing:1px;opacity:.8">MASLAHATÇI VOSITALARI</div><div style="font-size:27px;font-weight:800;margin-top:2px">${mine?'Mening asboblarim':'Maslahatçilar faoliyati tahlili'}</div><div style="opacity:.9;margin-top:4px;max-width:680px">${mine?"Tadbirlar natijasi, hamkorlar, vaqt taqsimoti, kompetensiya va xona holati — KPI dalillari va metodik yordam uçun ma'lumot.":`${esc(scopeLabel())}: maslahatçilar kiritgan ma'lumotlar jamlanmasi — kim qayerda metodik yordamga muhtojligini körsatadi.`}</div>
+   <div class="row" style="gap:8px;margin-top:14px">${tabs.map(([k,n])=>`<button class="rs-tab ${tab===k?'on':''}" data-vttab="${k}">${n}</button>`).join('')}</div></div>`;
+  return hero+(mine?vositaMine(tab):vositaStaff(tab));
+}
+function vositaMine(tab){
+  const R=myRep();
+  if(tab==='sess'){const L=(R.sess||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));const P=R.partners||[];
+    const reach=L.reduce((a,s)=>a+(s.n||0),0);const gr=L.filter(s=>s.pre!=null&&s.post!=null);const g=gr.length?gr.reduce((a,s)=>a+(s.post-s.pre),0)/gr.length:null;
+    const car=L.filter(s=>/karyera/i.test(s.type));
+    return `<div class="ov5" style="grid-template-columns:repeat(4,1fr)">${[['📒',L.length,'ta yozuv','Jami tadbir va sessiyalar'],['🧭',car.length,'ta','Karyera sessiyalari'],['👥',reach,'nafar','Qamrab olingan öquvçi / ota-ona'],['📈',g==null?'—':(g>0?'+':'')+Math.round(g),g==null?'':'%','Örtaça ösiş (oldin → keyin)']].map(([i,v,s,l])=>`<div class="ovc"><div class="ic" style="background:#E0F6F4;font-size:22px">${i}</div><div><div class="l">${l}</div><div class="v">${v}<small>${s}</small></div></div></div>`).join('')}</div>
+     <div class="card"><div class="row"><h2 style="margin:0">Jurnal</h2><span class="sp"></span><button class="btn acc" id="addSess">+ Qöşiş</button></div>
+     <p class="sub" style="margin:4px 0 10px">Karyera sessiyalari «Kasbga yönaltiriş» (20 ball) mezoni uçun dalil böladi — oylik işlar bilan birga tuman mutaxassisiga körinadi.</p>
+     ${L.length?`<div class="tw"><table><tr><th>Sana</th><th>Turi</th><th>Mavzu</th><th class="n">Qatnaşçi</th><th class="n">Oldin→Keyin</th><th></th></tr>${L.map(s=>`<tr><td>${esc(fmtND(s.date))}</td><td><span class="pill p-blue" style="font-size:10.5px">${esc(s.type)}</span></td><td><b>${esc(s.goal)}</b>${s.cls?` <span style="color:var(--muted)">· ${esc(s.cls)}</span>`:''}${s.pid&&P.find(p=>p.id===s.pid)?`<div style="font-size:12px;color:var(--muted)">🤝 ${esc(P.find(p=>p.id===s.pid).name)}</div>`:''}${s.res?`<div style="font-size:12px;color:var(--muted)">${esc(s.res)}</div>`:''}</td><td class="n">${s.n}</td><td class="n">${s.pre!=null&&s.post!=null?`${s.pre}% → <b style="color:${s.post>=s.pre?'#1F8A5B':'#D9534F'}">${s.post}%</b>`:'—'}</td><td style="white-space:nowrap"><button class="btn sm ghost" data-sedit="${esc(s.id)}">✎</button> <button class="btn sm red" data-sdel="${esc(s.id)}">×</button></td></tr>`).join('')}</table></div>`:'<div class="empty">Birinçi tadbir yoki karyera sessiyasini qöşing</div>'}</div>`}
+  if(tab==='part'){const P=R.partners||[];const S2=R.sess||[];
+    return `<div class="card"><div class="row"><h2 style="margin:0">Hamkorlar reyestri</h2><span class="pill p-acc">${P.length} ta</span><span class="sp"></span><button class="btn acc" id="addPart">+ Hamkor qöşiş</button></div>
+     ${P.length?`<div class="grid g3" style="margin-top:12px">${P.map(p=>`<div class="tile-t"><div class="row" style="flex-wrap:nowrap;gap:10px"><div class="em">🤝</div><div style="flex:1;min-width:0"><b>${esc(p.name)}</b><div style="font-size:12px;color:var(--muted)">${esc(p.type)}${p.who?' · '+esc(p.who):''}${p.tel?' · '+esc(p.tel):''}</div></div><button class="btn sm red" data-pdel="${esc(p.id)}">×</button></div>${p.note?`<div style="font-size:12.5px;margin-top:8px">${esc(p.note)}</div>`:''}<div style="font-size:12px;color:var(--brand);margin-top:8px">${S2.filter(s=>s.pid===p.id).length} ta birgalikdagi tadbir</div></div>`).join('')}</div>`:'<div class="empty">Korxona, OTM, kollej, mahalla va ota-onalar faollari bilan hamkorlikni qayd eting</div>'}</div>`}
+  if(tab==='time'){const T=R.time||{};const h=T.h||Array.from({length:5},()=>TIME_C.map(()=>''));const s=timeSum(h);const days=['Duşanba','Seşanba','Çorşanba','Payşanba','Juma'];
+    return `<div class="grid g21"><div class="card"><h2>5 kunlik vaqt kalkulyatori</h2><p class="sub" style="margin:-4px 0 10px">Bir hafta davomida har kuni qaysi işga necha soat ketganini yozing. Tavsiya: vaqtning <b>kamida 80%</b> i öquvçilarga bevosita va bilvosita xizmatga ketişi kerak.</p>
+     <div class="tw"><table><tr><th>Toifa</th>${days.map(d=>`<th class="n">${d}</th>`).join('')}<th class="n">Jami</th></tr>${TIME_C.map((c,ci)=>`<tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${c[1]};margin-right:6px"></i>${c[0]}</td>${days.map((_,di)=>`<td class="n"><input type="number" min="0" max="12" step="0.5" data-th="${di}|${ci}" value="${esc(h[di]?.[ci]??'')}" style="width:62px;text-align:right"></td>`).join('')}<td class="n"><b>${s.t[ci]||0}</b></td></tr>`).join('')}</table></div>
+     <div class="row" style="margin-top:10px"><label>Hafta boşi <input type="date" id="tWeek" value="${esc(T.week||todayStr())}"></label><span class="sp"></span><button class="btn" id="tSave">Saqlaş</button></div></div>
+     <div class="card"><h2>Natija</h2>${s.all?`<div style="font-size:46px;font-weight:800;color:${s.srv>=80?'#1F8A5B':s.srv>=60?'#E0A100':'#D9534F'}">${Math.round(s.srv)}%</div><div style="color:var(--muted)">öquvçilarga xizmat ulusi (${s.all} soatdan)</div>
+      <div class="dist" style="height:16px;margin-top:14px">${s.t.map((v,i)=>v?`<i style="flex:${v};background:${TIME_C[i][1]}" title="${TIME_C[i][0]}: ${v} soat"></i>`:'').join('')}</div>
+      <div class="lg" style="flex-direction:column;align-items:flex-start;gap:4px;margin-top:8px">${s.t.map((v,i)=>`<span><i style="background:${TIME_C[i][1]}"></i>${TIME_C[i][0]}: ${v} soat (${Math.round(v/s.all*100)}%)</span>`).join('')}</div>
+      ${s.srv<80?`<div class="note" style="margin-top:12px">Maslahatçiga oid bölmagan işlar köp. Bu natijani direktor bilan yillik kelişuvda muhokama qiling.</div>`:''}`:'<div class="empty">Jadvalni töldiring</div>'}
+      ${(R.timeHist||[]).length?`<h2 style="margin-top:16px">Oldingi haftalar</h2>${R.timeHist.slice(0,6).map(x=>`<div class="row" style="font-size:13px;padding:4px 0;border-bottom:1px dashed var(--line)"><span>${esc(fmtND(x.week))}</span><span class="sp"></span><b>${x.srv}%</b></div>`).join('')}`:''}</div></div>`}
+  if(tab==='comp'){const A=R.selfas||[];const last=A[0];const v=view.compDraft||(last?last.v.slice():[]);const sc=last?compScore(last.v):null;const prev=A[1]?compScore(A[1].v):null;
+    const weak=sc?COMP.map((b,i)=>({n:b[0],s:sc[i]})).filter(x=>x.s!=null).sort((a,b)=>a.s-b.s).slice(0,2):[];
+    return `<div class="grid g21"><div class="card"><h2>Kompetensiyalar böyiça özini baholaş</h2><p class="sub" style="margin:-4px 0 10px">Yiliga 1–2 marta töldiring. 1 — hali qila olmayman, 2 — qisman, 3 — yaxşi, 4 — boşqalarga örgata olaman.</p>
+     ${COMP.map((b,bi)=>`<div style="margin:12px 0 4px;font-weight:800;color:var(--brand)">${esc(b[0])}</div>${b[1].map((q,qi)=>{const k=bi*3+qi;return `<div class="row" style="padding:6px 0;border-bottom:1px solid var(--line);flex-wrap:nowrap"><span style="flex:1;font-size:13.5px">${esc(q)}</span>${[1,2,3,4].map(n=>`<button class="lk ${Number(v[k])===n?'on':''}" data-cq="${k}|${n}">${n}</button>`).join('')}</div>`}).join('')}`).join('')}
+     <div class="row" style="margin-top:12px"><span style="font-size:12.5px;color:var(--muted)">${v.filter(Boolean).length}/15 javob</span><span class="sp"></span><button class="btn" id="cSave">Natijani saqlaş</button></div></div>
+     <div class="card"><h2>Profilim</h2>${sc?`${COMP.map((b,i)=>`<div class="dir" style="grid-template-columns:1fr 70px"><div><div class="t">${esc(b[0])}</div><div class="bar"><i style="width:${(sc[i]||0)/4*100}%;background:${(sc[i]||0)>=3?'#1F8A5B':(sc[i]||0)>=2?'#E0A100':'#D9534F'}"></i></div></div><div class="p">${sc[i]==null?'—':sc[i].toFixed(1)}${prev&&prev[i]!=null&&sc[i]!=null&&sc[i]!==prev[i]?`<small style="color:${sc[i]>prev[i]?'#1F8A5B':'#D9534F'}"> ${sc[i]>prev[i]?'▲':'▼'}</small>`:''}</div></div>`).join('')}
+      <div style="font-size:12px;color:var(--muted);margin-top:6px">Oxirgi baholaş: ${esc(fmtND(last.date))}</div>${weak.length?`<div class="note" style="margin-top:12px">Rivojlantiriş uçun: <b>${weak.map(w=>esc(w.n)).join(', ')}</b>. <a href="#akademiya">Akademiyadan mos kurslarni toping →</a></div>`:''}`:'<div class="empty">Savollarga javob berib saqlang</div>'}</div></div>`}
+  if(tab==='room'){const r=R.room||{};const have=(r.items||[]);
+    return `<div class="card"><h2>Maslahat xonasi holati</h2><p class="sub" style="margin:-4px 0 12px">Yiliga bir marta yangilang — tuman va respublika jihozlaş ehtiyojini şu ma'lumotdan köradi.</p>
+     <div class="grid g3">${ROOM.map(x=>`<label class="tile-t" style="cursor:pointer;display:flex;gap:10px;align-items:center"><input type="checkbox" data-room="${esc(x)}" ${have.includes(x)?'checked':''}> ${esc(x)}</label>`).join('')}</div>
+     <div class="row" style="margin-top:12px;gap:10px"><label>Xona maydoni (m²) <input type="number" id="rArea" min="0" value="${esc(r.area||'')}" style="width:90px"></label><label style="flex:1">Izoh / ehtiyoj <input id="rNote" value="${esc(r.note||'')}" style="width:100%"></label><button class="btn" id="rSave">Saqlaş</button></div>
+     ${r.date?`<div style="font-size:12px;color:var(--muted);margin-top:8px">Oxirgi yangilaş: ${esc(fmtND(r.date))} · jihozlanganlik ${Math.round(have.length/ROOM.length*100)}%</div>`:''}</div>`}
+  const o=R.onb||{};const done=ONB.flatMap(x=>x[1]).filter(k=>o[k]).length,tot=ONB.flatMap(x=>x[1]).length;
+  return `<div class="card"><div class="row"><h2 style="margin:0">Yangi maslahatçining 3 oylik boşlanğiç reja</h2><span class="sp"></span><span class="pill p-acc">${done}/${tot}</span></div>
+   <div class="bar" style="margin:12px 0"><i style="width:${done/tot*100}%"></i></div>
+   <div class="grid g3">${ONB.map(([m,L])=>`<div class="tile-t"><div style="font-weight:800;color:var(--brand);margin-bottom:6px">${m}</div>${L.map(k=>`<label style="display:flex;gap:8px;padding:6px 0;font-size:13.5px;cursor:pointer"><input type="checkbox" data-onb="${esc(k)}" ${o[k]?'checked':''}> <span style="${o[k]?'text-decoration:line-through;color:var(--muted)':''}">${esc(k)}</span></label>`).join('')}</div>`).join('')}</div>
+   <p class="sub" style="margin-top:10px">Kerakli şablonlar: <a href="#resurs">Resurslar → Şablonlar</a> (direktor bilan kelişuv, yillik reja).</p></div>`;
+}
+function vositaStaff(tab){
+  const list=scopeList().filter(isActiveC);const R=c=>repOf(c.id)||{};
+  const pLnk=c=>`<a href="#m-${esc(c.id)}" style="color:inherit"><b>${esc(c.fio)}</b></a><div style="font-size:11.5px;color:var(--muted)">${esc(c.maktab||'')} · ${esc(c.tuman||'')}</div>`;
+  if(tab==='sess'){const all=list.flatMap(c=>(R(c).sess||[]).map(s=>({...s,c})));const by=SESS_T.map(t=>({t,n:all.filter(s=>s.type===t).length,r:all.filter(s=>s.type===t).reduce((a,s)=>a+(s.n||0),0)}));
+    const rows=list.map(c=>{const L=R(c).sess||[];const g=L.filter(s=>s.pre!=null&&s.post!=null);return {c,n:L.length,car:L.filter(s=>/karyera/i.test(s.type)).length,r:L.reduce((a,s)=>a+(s.n||0),0),g:g.length?g.reduce((a,s)=>a+(s.post-s.pre),0)/g.length:null}}).sort((a,b)=>b.n-a.n);
+    return `<div class="grid g21"><div class="card"><h2>Maslahatçilar kesimida</h2><div class="tw" style="max-height:520px"><table><tr><th>Maslahatçi</th><th class="n">Yozuv</th><th class="n">Karyera</th><th class="n">Qamrov</th><th class="n">Örtaça ösiş</th></tr>${rows.map(x=>`<tr><td>${pLnk(x.c)}</td><td class="n">${x.n}</td><td class="n">${x.car}</td><td class="n">${x.r}</td><td class="n">${x.g==null?'—':(x.g>0?'+':'')+Math.round(x.g)+'%'}</td></tr>`).join('')||'<tr><td colspan=5 class="empty">Maslahatçi yöq</td></tr>'}</table></div></div>
+     <div class="card"><h2>Turlar böyiça</h2>${by.map(b=>`<div class="dir" style="grid-template-columns:1fr 70px"><div><div class="t">${esc(b.t)}</div><div class="bar"><i style="width:${all.length?b.n/all.length*100:0}%"></i></div></div><div class="p" style="font-size:13px">${b.n} <small style="color:var(--muted)">/${b.r}</small></div></div>`).join('')}<div style="font-size:12px;color:var(--muted)">son / qamrab olinganlar</div></div></div>`}
+  if(tab==='part'){const all=list.flatMap(c=>(R(c).partners||[]).map(p=>({...p,c})));
+    return `<div class="grid g21"><div class="card"><h2>Hamkorlar (${all.length})</h2><div class="tw" style="max-height:520px"><table><tr><th>Hamkor</th><th>Turi</th><th>Maslahatçi</th></tr>${all.map(p=>`<tr><td><b>${esc(p.name)}</b>${p.note?`<div style="font-size:12px;color:var(--muted)">${esc(p.note)}</div>`:''}</td><td>${esc(p.type)}</td><td>${pLnk(p.c)}</td></tr>`).join('')||'<tr><td colspan=3 class="empty">Hali kiritilmagan</td></tr>'}</table></div></div>
+     <div class="card"><h2>Turlar böyiça</h2>${PART_T.map(t=>{const n=all.filter(p=>p.type===t).length;return `<div class="dir" style="grid-template-columns:1fr 50px"><div><div class="t">${esc(t)}</div><div class="bar"><i style="width:${all.length?n/all.length*100:0}%"></i></div></div><div class="p">${n}</div></div>`}).join('')}<div style="margin-top:10px;font-size:13px">Hamkori yöq maslahatçilar: <b>${list.filter(c=>!(R(c).partners||[]).length).length}</b> / ${list.length}</div></div></div>`}
+  if(tab==='time'){const rows=list.map(c=>({c,s:timeSum((R(c).time||{}).h),w:(R(c).time||{}).week})).filter(x=>x.s.all);const avg=rows.length?rows.reduce((a,x)=>a+x.s.srv,0)/rows.length:null;
+    return `<div class="grid g21"><div class="card"><h2>Vaqt taqsimoti — maslahatçilar</h2><div class="tw" style="max-height:520px"><table><tr><th>Maslahatçi</th><th>Taqsimot</th><th class="n">Xizmat ulusi</th></tr>${rows.sort((a,b)=>a.s.srv-b.s.srv).map(x=>`<tr><td>${pLnk(x.c)}</td><td style="min-width:180px"><div class="dist" style="height:10px">${x.s.t.map((v,i)=>v?`<i style="flex:${v};background:${TIME_C[i][1]}" title="${TIME_C[i][0]}: ${v} soat"></i>`:'').join('')}</div></td><td class="n"><b style="color:${x.s.srv>=80?'#1F8A5B':x.s.srv>=60?'#E0A100':'#D9534F'}">${Math.round(x.s.srv)}%</b></td></tr>`).join('')||'<tr><td colspan=3 class="empty">Hali kiritilmagan</td></tr>'}</table></div></div>
+     <div class="card"><h2>Örtaça</h2><div style="font-size:44px;font-weight:800">${avg==null?'—':Math.round(avg)+'%'}</div><div style="color:var(--muted)">öquvçilarga xizmat ulusi (${rows.length} / ${list.length} nafar kiritgan)</div><div style="margin-top:10px">80% dan past: <b style="color:#D9534F">${rows.filter(x=>x.s.srv<80).length}</b> nafar</div><div class="lg" style="flex-direction:column;align-items:flex-start;gap:4px;margin-top:12px">${TIME_C.map(c=>`<span><i style="background:${c[1]}"></i>${c[0]}</span>`).join('')}</div></div></div>`}
+  if(tab==='comp'){const rows=list.map(c=>{const A=R(c).selfas||[];return {c,sc:A[0]?compScore(A[0].v):null,d:A[0]&&A[0].date}}).filter(x=>x.sc);
+    const avg=COMP.map((_,i)=>{const xs=rows.map(r=>r.sc[i]).filter(x=>x!=null);return xs.length?xs.reduce((a,x)=>a+x,0)/xs.length:null});
+    return `<div class="grid g21"><div class="card"><h2>Kompetensiya profillari</h2><div class="tw" style="max-height:520px"><table><tr><th>Maslahatçi</th>${COMP.map(b=>`<th class="n" style="font-size:11px">${esc(b[0])}</th>`).join('')}</tr>${rows.map(r=>`<tr><td>${pLnk(r.c)}</td>${r.sc.map(v=>`<td class="n"><span style="font-weight:700;color:${v==null?'var(--muted)':v>=3?'#1F8A5B':v>=2?'#E0A100':'#D9534F'}">${v==null?'—':v.toFixed(1)}</span></td>`).join('')}</tr>`).join('')||`<tr><td colspan=${COMP.length+1} class="empty">Hali özini baholaş ötkazilmagan</td></tr>`}</table></div></div>
+     <div class="card"><h2>Hudud örtaçasi (1–4)</h2>${COMP.map((b,i)=>`<div class="dir" style="grid-template-columns:1fr 50px"><div><div class="t">${esc(b[0])}</div><div class="bar"><i style="width:${(avg[i]||0)/4*100}%;background:${(avg[i]||0)>=3?'#1F8A5B':(avg[i]||0)>=2?'#E0A100':'#D9534F'}"></i></div></div><div class="p">${avg[i]==null?'—':avg[i].toFixed(1)}</div></div>`).join('')}<div style="font-size:12.5px;color:var(--muted);margin-top:8px">${rows.length} / ${list.length} nafar baholagan. Eng past yönaliş böyiça seminar yoki Akademiya kursini rejalaştiring.</div></div></div>`}
+  if(tab==='room'){const rows=list.map(c=>({c,r:R(c).room})).filter(x=>x.r);
+    return `<div class="grid g21"><div class="card"><h2>Jihozlaş ehtiyoji</h2>${ROOM.map(x=>{const n=rows.filter(r=>(r.r.items||[]).includes(x)).length;const p=rows.length?n/rows.length*100:0;return `<div class="dir" style="grid-template-columns:1fr 110px"><div><div class="t">${esc(x)}</div><div class="bar"><i style="width:${p}%;background:${p>=70?'#1F8A5B':p>=40?'#E0A100':'#D9534F'}"></i></div></div><div class="p" style="font-size:13px">${n}/${rows.length} · ${Math.round(p)}%</div></div>`}).join('')}<div style="font-size:12.5px;color:var(--muted)">${rows.length} / ${list.length} nafar maslahatçi xona holatini kiritgan</div></div>
+     <div class="card"><h2>Eng kam jihozlangan xonalar</h2>${rows.sort((a,b)=>(a.r.items||[]).length-(b.r.items||[]).length).slice(0,10).map(x=>`<div class="row" style="padding:6px 0;border-bottom:1px dashed var(--line);flex-wrap:nowrap"><div style="flex:1;min-width:0">${pLnk(x.c)}</div><b>${Math.round((x.r.items||[]).length/ROOM.length*100)}%</b></div>`).join('')||'<div class="empty">Hali kiritilmagan</div>'}</div></div>`}
+  const tot=ONB.flatMap(x=>x[1]).length;const rows=list.map(c=>{const o=R(c).onb||{};return {c,d:ONB.flatMap(x=>x[1]).filter(k=>o[k]).length}}).sort((a,b)=>a.d-b.d);
+  return `<div class="card"><h2>Boşlanğiç reja bajarilişi</h2><p class="sub" style="margin:-4px 0 10px">Asosan yangi tayinlangan maslahatçilar uçun. ${tot} ta qadam.</p><div class="tw" style="max-height:560px"><table><tr><th>Maslahatçi</th><th>Bajarilgan</th><th class="n"></th></tr>${rows.map(x=>`<tr><td>${pLnk(x.c)}</td><td style="width:45%"><div class="bar"><i style="width:${x.d/tot*100}%"></i></div></td><td class="n">${x.d}/${tot}</td></tr>`).join('')}</table></div></div>`;
+}
+function bindVosita(){
+  document.querySelectorAll('[data-vttab]').forEach(b=>b.onclick=()=>{view.vtTab=b.dataset.vttab;view.compDraft=null;render()});
+  if($('#addSess'))$('#addSess').onclick=()=>sessForm();
+  document.querySelectorAll('[data-sedit]').forEach(b=>b.onclick=()=>sessForm((myRep().sess||[]).find(s=>s.id===b.dataset.sedit)));
+  document.querySelectorAll('[data-sdel]').forEach(b=>b.onclick=()=>confirmBox("Yozuv öçirilsinmi?",()=>saveMine({sess:(myRep().sess||[]).filter(s=>s.id!==b.dataset.sdel)})));
+  if($('#addPart'))$('#addPart').onclick=partForm;
+  document.querySelectorAll('[data-pdel]').forEach(b=>b.onclick=()=>confirmBox("Hamkor öçirilsinmi?",()=>saveMine({partners:(myRep().partners||[]).filter(s=>s.id!==b.dataset.pdel)})));
+  if($('#tSave'))$('#tSave').onclick=async()=>{const h=Array.from({length:5},()=>TIME_C.map(()=>''));document.querySelectorAll('[data-th]').forEach(i=>{const [d,c]=i.dataset.th.split('|');h[d][c]=i.value===''?'':Number(i.value)});
+    const s=timeSum(h);if(!s.all){toast('Kamida bitta katakni töldiring');return}const week=$('#tWeek').value||todayStr();const R=myRep();
+    const hist=[{week,srv:Math.round(s.srv),all:s.all},...(R.timeHist||[]).filter(x=>x.week!==week)].slice(0,26);
+    try{await saveMine({time:{week,h},timeHist:hist});toast('Saqlandi')}catch(e){}};
+  document.querySelectorAll('[data-cq]').forEach(b=>b.onclick=()=>{const [k,n]=b.dataset.cq.split('|');const last=(myRep().selfas||[])[0];view.compDraft=view.compDraft||(last?last.v.slice():[]);view.compDraft[k]=Number(n);render()});
+  if($('#cSave'))$('#cSave').onclick=async()=>{const v=view.compDraft;if(!v||v.filter(Boolean).length<15){toast('Barça 15 ta savolga javob bering');return}
+    try{await saveMine({selfas:[{date:todayStr(),v:Array.from({length:15},(_,i)=>v[i]||0)},...(myRep().selfas||[])].slice(0,6)});view.compDraft=null;toast('Natija saqlandi')}catch(e){}};
+  if($('#rSave'))$('#rSave').onclick=async()=>{const items=[...document.querySelectorAll('[data-room]')].filter(i=>i.checked).map(i=>i.dataset.room);try{await saveMine({room:{items,area:$('#rArea').value,note:$('#rNote').value.trim(),date:todayStr()}});toast('Saqlandi')}catch(e){}};
+  document.querySelectorAll('[data-onb]').forEach(i=>i.onchange=async()=>{const o={...(myRep().onb||{})};if(i.checked)o[i.dataset.onb]=todayStr();else delete o[i.dataset.onb];try{await saveMine({onb:o})}catch(e){}});
+}
+
+/* ================= Sahifa foydaliligi bahosi ================= */
+function fbWidget(p){if(!Auth.uid||p==='profil')return '';const d=(S.fb||[]).find(x=>x.id===Auth.uid);const v=d&&d.p?d.p[p]:null;
+  return `<div class="fbw"><span>Bu sahifa sizga foydali böldimi?</span>${['😞','🙁','😐','🙂','🤩'].map((e,i)=>`<button class="${v===i+1?'on':''}" data-fb="${i+1}" title="${['Umuman yöq','Kam','Örtaça','Foydali','Juda foydali'][i]}">${e}</button>`).join('')}${v?'<em>Rahmat!</em>':''}</div>`}
+function bindFb(){document.querySelectorAll('[data-fb]').forEach(b=>b.onclick=async()=>{const p=page();const d=(S.fb||[]).find(x=>x.id===Auth.uid);
+  try{await Store.set('fb',Auth.uid,{p:{...((d&&d.p)||{}),[p]:Number(b.dataset.fb)},r:role.r,at:new Date().toISOString()});toast('Bahoyingiz uçun rahmat')}catch(e){}})}
+
+/* ================= AI yordamçi ================= */
+const AI_AUD={mas:['Maslahatçi','🧑‍🏫',"Men maktab maslahatçisiman. Kundalik işim, KPI mezonlari, dalil tayyorlaş, tadbir g'oyalari böyiça yordam kerak."],staff:['Tuman / viloyat mutaxassisi','🗂',"Men hududiy mutaxassisman. Maslahatçilarni baholaş, metodik yordam va monitoring böyiça yordam kerak."],ota:['Ota-ona','👪',"Men ota-onaman. Farzandimning kasb tanlaşi va maktab maslahatçisi bilan işlaş haqida savolim bor."],oq:["Öquvçi",'🎒',"Men öquvçiman. Kasb tanlaş, qiziqişlarim va kelajak rejam haqida maslahat kerak."]};
+let aiState={aud:null,msgs:[],busy:false};
+function aiSys(){const t=task(view.month);return `Sen «KELAJAK MONITORING» platformasidagi «Maslahatçi AI» yordamçisisan (Özbekiston, maktab maslahatçilari tizimi). Faqat özbek tilida, lotin yozuvida, qisqa va amaliy javob ber. Suhbatdoş: ${AI_AUD[aiState.aud][0]}.
+Platforma haqida: maslahatçi har oy 8 mezon (100 ball) böyiça işlarini dalillar bilan kiritadi, tuman (şahar) mutaxassisi ball qöyadi. Joriy oy (${t.label}) mezonlari: ${t.criteria.map(c=>c.n+' — '+c.max+' ball').join('; ')}. Darajalar: Ekspert (90+), Ilğor (75–89), Malakali (60–74), Boşlanğiç (<60). Öquvçilar kengaşi 365-son buyruq asosida işlaydi. Platformada Resurslar (şablonlar, hujjatlar), Vositalar (tadbir jurnali, hamkorlar, vaqt taqsimoti, özini baholaş), Akademiya va Qöllanma bölimlari bor.
+Şaxsiy ma'lumot (ism, telefon, tibbiy holat) söramagin. Agar öquvçi xavf ostida bölsa yoki öziga zarar yetkaziş haqida gapirsa, darhol yaqin kattalar, maktab psixologi bilan bog'laniş kerakligini, favqulodda holatda esa 103 (tez yordam) yoki 102 ga qöng'iroq qilişni ayt. Bilmagan rasmiy faktni töqima.`}
+function aiPanel(){const o=document.getElementById('aiPanel');if(o){o.remove();return}
+  const el=document.createElement('div');el.id='aiPanel';el.className='aip';document.body.appendChild(el);aiDraw()}
+function aiDraw(){const el=document.getElementById('aiPanel');if(!el)return;
+  el.innerHTML=`<div class="aih"><b>✨ Maslahatçi AI</b><span style="flex:1"></span>${aiState.aud?'<button id="aiBack" title="Auditoriyani almaştiriş">↺</button>':''}<button id="aiX">×</button></div>
+   <div class="aib" id="aiB">${!aiState.aud?`<div style="font-size:13.5px;margin-bottom:10px">Siz kimsiz? Javoblar şunga moslaşadi.</div>${Object.entries(AI_AUD).map(([k,v])=>`<button class="aiaud" data-aud="${k}">${v[1]} ${v[0]}</button>`).join('')}`
+   :aiState.msgs.map(m=>`<div class="aim ${m.role}"></div>`).join('')+(aiState.busy&&!(aiState.msgs.at(-1)||{}).live?'<div class="aim assistant">⏳ ...</div>':'')||''}</div>
+   ${aiState.aud?`<form class="aif" id="aiF"><input id="aiQ" placeholder="Savolingizni yozing…" autocomplete="off" ${aiState.busy?'disabled':''}><button ${aiState.busy?'disabled':''}>➤</button></form>`:''}`;
+  const ms=el.querySelectorAll('.aim');aiState.msgs.forEach((m,i)=>{if(ms[i])ms[i].textContent=m.content});
+  const B=document.getElementById('aiB');B.scrollTop=B.scrollHeight;
+  el.querySelector('#aiX').onclick=()=>el.remove();
+  const bk=el.querySelector('#aiBack');if(bk)bk.onclick=()=>{aiState={aud:null,msgs:[],busy:false};aiDraw()};
+  el.querySelectorAll('[data-aud]').forEach(b=>b.onclick=()=>{aiState.aud=b.dataset.aud;aiState.msgs=[{role:'assistant',content:"Assalomu alaykum! "+(b.dataset.aud==='mas'?"Masalan söraşingiz mumkin: «Kasbga yönaltiriş mezoni uçun qanday dalil yuklasam böladi?»":b.dataset.aud==='staff'?"Masalan: «Ball qöyişda qaysi dalillarga e'tibor beriş kerak?»":b.dataset.aud==='ota'?"Masalan: «Farzandim qaysi kasbga qiziqişini qanday biliş mumkin?»":"Masalan: «Menga qaysi kasblar mos kelişi mumkin?»")}];aiDraw()});
+  const f=el.querySelector('#aiF');if(f){el.querySelector('#aiQ').focus();f.onsubmit=async e=>{e.preventDefault();const q=el.querySelector('#aiQ').value.trim();if(!q||aiState.busy)return;
+    let sample=null;try{sample=(window.claude&&claude.use)?await claude.use('sample'):null}catch(x){}
+    if(!sample){aiState.msgs.push({role:'user',content:q},{role:'assistant',content:"AI yordamçi bu körinişda mavjud emas (platformani claude.ai orqali oçganda işlaydi)."});aiDraw();return}
+    aiState.msgs.push({role:'user',content:q});aiState.busy=true;aiDraw();
+    const conv=aiState.msgs.filter((m,i)=>!(i===0&&m.role==='assistant')).slice(-10).map(m=>({role:m.role,content:m.content}));conv[0]={role:'user',content:aiSys()+'\n\nSavol: '+conv[0].content};
+    const live={role:'assistant',content:'',live:true};
+    try{const r=await sample(conv,{cache:false,onText:({text})=>{live.content=text;if(!aiState.msgs.includes(live))aiState.msgs.push(live);aiDraw()}});live.content=r.text;if(!aiState.msgs.includes(live))aiState.msgs.push(live)}
+    catch(x){aiState.msgs.push({role:'assistant',content:x&&x.code==='rate_limited'?"Hozir söroqlar köp — birozdan keyin qayta urinib köring.":x&&x.code==='not_granted'?"AI yordamçidan foydalaniş uçun ruxsat berilmagan.":"Javob olib bölmadi. Qayta urinib köring."})}
+    delete live.live;aiState.busy=false;aiDraw()}}
+}
+
+/* ================= Kadrlar zaxirasi: lavozim profili va tanlov bosqiçlari ================= */
+const VAC_STEPS=[['ariza','Anketa yuboriş'],['kurs','Akademiya kiriş kursi'],['suhbat','Suhbat va taqdimot'],['zaxira','Zaxiraga kiritiş'],['tayin','Lavozimga tayinlaş'],['tayyor','Boşlanğiç reja (3 oy)']];
+function vacTimeline(st,c){const idx=!c||!c.fio?-1:!st||st.st==='yangi'?0:st.st==='suhbat'?2:st.st==='zaxira'?3:st.st==='tayin'?5:st.st==='rad'?-2:0;
+  return `<div class="card"><div class="row"><h2 style="margin:0">Tanlov bosqiçlari</h2><span class="sp"></span>${idx===-2?'<span class="pill p-gray">Bu safar rad etilgan</span>':''}</div><div class="vtl">${VAC_STEPS.map(([k,n],i)=>`<div class="st ${i<idx?'ok':i===idx?'cur':''}"><b>${i<idx?'✔':i+1}</b><span>${n}</span></div>`).join('')}</div>
+   <div style="font-size:12.5px;color:var(--muted);margin-top:8px">Suhbatda nomzod oldindan berilgan mavzu (masalan, «9-sinflar uçun kasb tanlaş haftasi») böyiça 5 daqiqalik taqdimot qiladi.</div></div>`}
+function vacProfile(open){return `<details class="card" ${open?'open':''} style="margin-bottom:16px"><summary style="cursor:pointer;font-weight:800;font-size:16px">📋 Maktab maslahatçisi — lavozim profili va talablar</summary>
+  <div class="grid g3" style="margin-top:12px"><div><b>Vazifalar</b><ul style="font-size:13.5px;padding-left:18px;margin:6px 0">${["Öquvçilarga yakka va guruh karyera sessiyalari","Öquvçilar kengaşi va tögaraklarni muvofiqlaştiriş","Ota-onalar, öqituvçilar, OTM va korxonalar bilan hamkorlik","Oylik ijro va dalillarni platformaga kiritiş"].map(x=>`<li>${x}</li>`).join('')}</ul></div>
+  <div><b>Talablar</b><ul style="font-size:13.5px;padding-left:18px;margin:6px 0">${["Oliy pedagogik yoki psixologik ma'lumot","Yoşlar bilan işlaşga qiziqiş, ijobiy va oçiq muloqot","Jamoada işlaş, vaqtni rejalaştiriş","Pedagogik tajriba afzallik"].map(x=>`<li>${x}</li>`).join('')}</ul></div>
+  <div><b>Kompetensiyalar</b><ul style="font-size:13.5px;padding-left:18px;margin:6px 0">${COMP.map(b=>`<li>${esc(b[0])}</li>`).join('')}</ul><div style="font-size:12.5px;color:var(--muted)">Tayinlangandan söng 3 oylik boşlanğiç reja va Akademiya kurslari beriladi.</div></div></div></details>`}
+
 function homeCards(allR,all,m){
   const vac=vacOf(scopeFilter()); const sch=schoolsOf(all,vac); const ij=ijroAgg(all); const ms=monthStAgg(all,m);
   const tv=all.map(c=>monthTotal(m,c.id)).filter(x=>x!=null); const avg=tv.length?tv.reduce((a,b)=>a+b,0)/tv.length:null; const exc=tv.filter(x=>x>=86).length;
@@ -1717,6 +2217,7 @@ function pageMaslahatchilar(){
   const dups=(canManageC()||canTransfer()||isAdmin())?dupGroups(filtered({vil:view.vil,tum:view.tum})):[];
   const AC=ageCats();
   return `<h1>Maslahatçilar reyestri</h1><p class="sub">Har bir maslahatçining öz sahifasi bor: F.I.O. ustiga bosing. ${canManageC()?'Siz öz tumaningiz maslahatçilarini qöşasiz, tahrirlaysiz, arxivlaysiz va vakant lavozimlarni yuritasiz.':'Maslahatçilarni faqat tuman (şahar) mutaxassisi qöşadi.'}${canTransfer()?' Siz maslahatçini boşqa tumanga köçira olasiz (tarix saqlanadi).':''}</p>
+  ${portfolioCard(filtered({vil:view.vil,tum:view.tum}).filter(isActiveC))}<div style="height:18px"></div>
   ${canManageC()&&pending.length?`<div class="card" style="margin-bottom:16px;border-color:var(--acc)"><h2>Sahifani tasdiqlaş sörövlari (${pending.length})</h2><p class="sub" style="margin-top:-6px">Maslahatçi platformaga kirib öz profilini tanladi. Tasdiqlangandan keyin u faqat öz sahifasiga iş kirita oladi.</p>
     <table>${pending.map(r=>{const c=S.counselors.find(x=>x.id===r.cid);const nm=names[r.id];return `<tr><td>Kirgan foydalanuvçi: <b>${esc(nm||'(ism aniqlanmadi)')}</b></td><td>→ ${esc(c.fio)}<div style="color:var(--muted);font-size:12px">${esc(c.maktab)} • ${esc(c.tuman)}</div></td><td>${c.uid?'<span class="pill p-warn">Boşqa foydalanuvçiga bog\'langan</span>':''}</td><td style="text-align:right"><button class="btn sm" data-approve="${esc(r.id)}">Tasdiqlaş</button></td></tr>`}).join('')}</table></div>`:''}
   <div class="row" style="margin-bottom:8px">${regionFilter(true)}
@@ -2052,20 +2553,23 @@ function pageRivoj(){
 /* Yangiliklar: auditoriya, amal qiliş muddati, ilova (TZ 4.2) */
 function newsVisible(){const t=todayStr();return S.news.filter(n=>(!n.until||n.until>=t)&&(!n.aud||n.aud==='all'||(n.aud==='mas'&&(role.r==='mas'||role.r==='resp'))||(n.aud==='staff'&&role.r!=='mas'))&&(!n.vil||role.r==='resp'||n.vil===role.vil))}
 function newsForm(){
-  let files=[];
+  let files=[],cover=null;
   const draw=()=>{const keep=document.querySelector('#nf')?Object.fromEntries(new FormData($('#nf'))):{};
   openModal(`<h2>Yangilik yoki e'lon qöşiş</h2><form id="nf" class="grid" style="gap:10px">
-   <div class="grid g3" style="gap:10px"><label>Turi<br><select name="kind" style="width:100%"><option value="yangilik">Yangilik</option><option value="elon" ${keep.kind==='elon'?'selected':''}>E'lon</option></select></label>
+   <div class="grid g3" style="gap:10px"><label>Turkum<br><select name="kind" style="width:100%">${Object.entries(NCAT).map(([k,v])=>`<option value="${k}" ${keep.kind===k?'selected':''}>${v[1]} ${v[0]}</option>`).join('')}</select></label>
    <label>Auditoriya<br><select name="aud" style="width:100%"><option value="all">Hammaga</option><option value="mas" ${keep.aud==='mas'?'selected':''}>Faqat maslahatçilarga</option><option value="staff" ${keep.aud==='staff'?'selected':''}>Faqat mutaxassislarga</option></select></label>
    <label>Amal qiliş muddati<br><input type="date" name="until" value="${esc(keep.until||'')}" style="width:100%"></label></div>
    <label>Sarlavha<br><input name="title" required value="${esc(keep.title||'')}" style="width:100%"></label>
    <label>Matn<br><textarea name="body" required>${esc(keep.body||'')}</textarea></label>
+   <div class="row" style="gap:10px;align-items:center">${cover?`<img src="${esc(fileSrc(cover))}" style="width:120px;height:72px;object-fit:cover;border-radius:8px">`:''}<label class="btn sm acc evbtn">🖼 ${cover?'Muqovani almaştiriş':'Muqova rasmi (JPG/PNG)'}<input type="file" id="nwCov" accept=".jpg,.jpeg,.png" hidden></label>${cover?'<button type="button" class="btn sm ghost" id="nwCovX">×</button>':''}</div>
    <div><label class="btn sm ghost evbtn">📎 Ilova (PDF, Word, Excel, rasm)<input type="file" id="nwFile" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png" hidden></label>${files.length?`<div class="evl">${evList(files)}</div>`:''}<p class="mode" id="nwP" style="opacity:1;color:var(--brand)"></p></div>
    <label><input type="checkbox" name="pinned" ${keep.pinned?'checked':''}> Yuqorida mahkamlaş</label>
    <div class="row"><button class="btn">E'lon qiliş</button><button type="button" class="btn ghost" onclick="closeModal()">Bekor qiliş</button></div></form>`);
+  $('#nwCov').onchange=async()=>{const f=$('#nwCov').files[0];if(!f)return;$('#nwP').textContent='⏳ muqova yuklanmoqda…';try{cover=await uploadEvidence(f)}catch(e){toast(e.message||'Yuklab bölmadi')}draw()};
+  if($('#nwCovX'))$('#nwCovX').onclick=()=>{cover=null;draw()};
   $('#nwFile').onchange=async()=>{const f=$('#nwFile').files[0];if(!f)return;$('#nwP').textContent='⏳ yuklanmoqda…';try{files.push(await uploadEvidence(f))}catch(e){toast(e.message||'Yuklab bölmadi')}draw()};
   $('#nf').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
-    try{logA("E'lon qöşildi",f.title.trim(),f.aud);await Store.set('news',Store.newId('n'),{kind:f.kind,aud:f.aud,until:f.until||'',title:f.title.trim(),body:f.body.trim(),pinned:!!f.pinned,files,vil:role.r==='resp'?'':role.vil||'',date:todayStr()});closeModal();toast("E'lon qilindi")}catch(x){}};};
+    try{logA("E'lon qöşildi",f.title.trim(),f.aud);await Store.set('news',Store.newId('n'),{kind:f.kind,aud:f.aud,until:f.until||'',title:f.title.trim(),body:f.body.trim(),pinned:!!f.pinned,files,cover,vil:role.r==='resp'?'':role.vil||'',date:todayStr()});closeModal();toast("E'lon qilindi")}catch(x){}};};
   draw();
 }
 function bindTZ4(){
@@ -2787,6 +3291,7 @@ function pageNomzod(){
   if(role.r==='nomzod'){const c=myCand()||{};const st=candSt(candId());const rd=candReady(c);const cs=coursesFor('nomzod');const a=c.acad||{};
     return ACSS+`<div class="ac-hero"><div class="row" style="gap:20px;position:relative;z-index:1"><img src="${MLOGO_V}" alt="Maslahatçi" style="height:96px;flex:none">${ring(rd,104,'#F4B740',rd+'%')}<div style="flex:1;min-width:240px"><div style="font-size:13px;opacity:.8;font-weight:700">KADRLAR ZAXIRASI</div><div style="font-size:28px;font-weight:900">Maslahatçi bölmoqçiman</div><div style="opacity:.88;margin-top:4px">Anketani töldiring, Akademiyada kirişi kurslarini öting — tayyorgarlik darajangiz oşadi va hududingizdagi mutaxassislar sizni körib çiqadi.</div></div>
      <div class="ac-stat"><b>${st?CST[st.st][0]:'Yangi'}</b><span>holat</span></div></div></div>
+     ${vacTimeline(st,c)}${vacProfile(false)}
      ${st&&st.note?`<div class="note">Mutaxassis izohi: ${esc(st.note)}</div>`:''}
      <div class="grid g21"><div class="card"><h2>Anketa</h2><form id="cdf" class="grid" style="gap:10px">
       <label>F.I.O. *<br><input name="fio" required value="${esc(c.fio||meName()||'')}" style="width:100%"></label>
@@ -2806,7 +3311,7 @@ function pageNomzod(){
   const f=view.cnf||'';const L=list.filter(c=>!f||((candSt(c.id)||{}).st||'yangi')===f).sort((a,b)=>candReady(b)-candReady(a));
   const vacFor=c=>vacOf({vil:c.vil,tum:c.tum});
   const denied=Store.mode==='db'&&!Auth.editor&&!Auth.owner;
-  return ACSS+`<div class="ac-hero" style="padding:20px 24px"><div class="row" style="gap:16px;position:relative;z-index:1"><img src="${MLOGO_V}" alt="Maslahatçi" style="height:84px;flex:none"><div style="flex:1"><div style="font-size:24px;font-weight:900">Kadrlar zaxirasi</div><div style="opacity:.88">«Maslahatçi bölmoqçiman» anketasini töldirgan nomzodlar, ularning tayyorgarlik darajasi va hududdagi vakant lavozimlar.</div></div>
+  return ACSS+`${vacProfile(false)}<div class="ac-hero" style="padding:20px 24px"><div class="row" style="gap:16px;position:relative;z-index:1"><img src="${MLOGO_V}" alt="Maslahatçi" style="height:84px;flex:none"><div style="flex:1"><div style="font-size:24px;font-weight:900">Kadrlar zaxirasi</div><div style="opacity:.88">«Maslahatçi bölmoqçiman» anketasini töldirgan nomzodlar, ularning tayyorgarlik darajasi va hududdagi vakant lavozimlar.</div></div>
     <div class="ac-stat"><b>${list.length}</b><span>nomzod</span></div><div class="ac-stat"><b>${vacOf(scopeFilter()).length}</b><span>vakant lavozim</span></div></div></div>
    ${denied?'<div class="note">Nomzodlar şaxsiy ma\'lumotlarini faqat «Editor» huquqiga ega mutaxassislar köradi.</div>':''}
    <div class="row" style="margin-bottom:10px"><div class="tabs" style="margin:0">${[['','Barçasi'],...Object.entries(CST).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<div class="tab ${f===k?'on':''}" data-cnf="${k}">${n}</div>`).join('')}</div></div>

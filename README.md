@@ -13,6 +13,12 @@ Demo versiyadagi barça ma'lumotlar soxta. Ular faqat foydalanuvçining öz brau
 - **Baholaş:** ballni faqat tuman (şahar) mutaxassisi kiritadi; mezonlar böyiça izoh, maslahatçining 5 kun içida e'tiroz bildirişi.
 - **Maslahatçi sahifasi:** rasm, bajarilgan işlar (dalil havolasi bilan), yutuq va sertifikatlar, natija körsatkiçlari.
 - **Monitoring:** Respublika har oy qöşimça monitoring topşiriqlarini beradi.
+- **Bosh sahifa:** yangiliklar kartalari (muqova rasmi, turkum, sana), umumiy statistika paneli (maktablar, arizalar, maslahatçilar, vakant maktablar, zaxira nomzodlar), yoş va gender/ma'lumot taqsimoti, rangli Respublika xaritasi.
+- **Maslahatçilar portfoliosi:** til va menejerlik sertifikatlari, malaka sertifikatlari, tanlov ğoliblari; maslahatçi hujjatni öz sahifasidan yuklaydi.
+- **Resurslar:** 8 ta Word şablon (böş va töldirilgan namuna), hujjatlar kutubxonasi (yil/turkum filtri, qidiruv, sahifalaş), sahifalar bahosi.
+- **Vositalar:** tadbir va karyera sessiyalari jurnali (oldin/keyin natija), hamkorlar reyestri, 5 kunlik vaqt taqsimoti kalkulyatori, kompetensiya böyiça özini baholaş, maslahat xonasi holati, yangi maslahatçining 3 oylik boşlanğiç reja; hududiy mutaxassislar uçun jamlanma.
+- **Maslahatçi AI:** maslahatçi, mutaxassis, ota-ona va öquvçi uçun AI yordamçi (faqat claude.ai orqali oçilganda işlaydi).
+- **Kadrlar zaxirasi:** tanlov bosqiçlari va lavozim profili.
 - **Tahlil:** Özbekiston xaritasi, erkak/ayol nisbati, maslahatçilar darajalari, xavf guruhi, baholaş adolatini tekşiriş, nominatsiyalar, Word/CSV hisobotlar, özgarişlar tarixi.
 
 ## Fayllar

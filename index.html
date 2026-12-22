@@ -871,7 +871,7 @@ function pageBosh(){
   ${newsSection()}
   ${role.r!=='mas'?`<div class="sec"><div><div class="e">Umumiy körsatkiçlar</div><h2>📊 Statistika</h2></div></div>`+statsOverview(all):''}
   ${notifCard()}
-  ${homeCards(allR,all,m)}
+  ${role.r==='mas'?homeCards(allR,all,m):''}
   ${leaderWidget(scoped()?scopeList().filter(isActiveC):S.counselors.filter(isActiveC))}
   ${drillCard(all,m)}
   ${role.r==='mas'&&myCid()?(()=>{const up=upcomingFor(myCid());const rk=riskOf(myCid());return up.map(u=>`<div class="note" style="margin-top:16px">⏰ «${esc(u.mt.title)}» topşiriği muddatiga <b>${u.d}</b> kun qoldi — <a href="#mening">Hisobot berish</a></div>`).join('')+(rk.length?`<div class="note" style="background:var(--warnbg);color:#7a5600;margin-top:10px">⚠️ ${rk.map(esc).join(' • ')}</div>`:'')})():''}

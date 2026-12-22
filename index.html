@@ -887,12 +887,12 @@ function pageBosh(){
    <img src="${MLOGO_H}" alt="Maslahatçi" style="height:64px;max-width:100%">
    <div style="flex:1;min-width:220px;border-left:1px solid rgba(255,255,255,.25);padding-left:20px"><div style="font-size:19px;font-weight:800">Maktab maslahatçilari platformasi</div><div style="opacity:.85;font-size:13px;margin-top:2px">Kundalik, oylik ijro, KPI, Akademiya va Qöllanma — bir joyda</div></div>
    <div class="row" style="gap:8px">${(role.r==='mas'?[['kundalik','📔 Kundalik'],['akademiya','🎓 Akademiya'],['qollanma','📘 Qöllanma']]:[['akademiya','🎓 Akademiya'],['qollanma','📘 Qöllanma']]).filter(([k])=>navPages().includes(k)).map(([k,n])=>`<a href="#${k}" class="btn sm" style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;text-decoration:none">${n}</a>`).join('')}</div></div>
-  ${whoCard()}<div style="height:12px"></div>
   <div class="pghead"><div><span class="lvl">${role.r==='mas'?'Maslahatçi':scoped()&&role.tum?'Tuman darajasi':(scoped()&&role.vil)||view.mapVil?'Viloyat darajasi':'Respublika darajasi'}</span><span class="pgt">${esc(scopeLabel()==='Respublika böyiça'?"Özbekiston Respublikasi":scopeLabel())}</span>
    <div class="s">2026–2027-öquv yili · ${esc(t.label)} · oylik baholaş · 8 mezon × 100 ball</div></div>
    <div class="row" style="gap:6px"><span class="pill ${t.status==='faol'?'p-ok':t.status==='yopiq'?'p-gray':'p-warn'}">Vazifalar: ${t.status==='faol'?'Faol':t.status==='yopiq'?'Yopiq':'Kutilmoqda'}</span>${t.deadline?`<span class="pill p-acc">Muddat: ${esc(t.deadline)}</span>`:''}</div></div>
   ${monthTabs(m,'mt')}
   ${role.r==='resp'?`<div class="sec"><div><div class="e">Hududlar kesimida</div><h2>🗺 Respublika xaritasi</h2></div></div>`+mapCard(m):''}
+  ${whoCard()}
   ${newsSection()}
   ${role.r!=='mas'?`<div class="sec"><div><div class="e">Umumiy körsatkiçlar</div><h2>📊 Statistika</h2></div></div>`+statsOverview(all):''}
   ${notifCard()}

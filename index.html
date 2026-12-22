@@ -881,12 +881,6 @@ function pageBosh(){
    return `<div class="card" style="margin-top:16px"><div class="row"><h2 style="margin:0">Maslahatçilar darajalari</h2><span class="sp"></span><span class="pill p-gray">${esc(scopeLabel())}</span></div>
    <div class="grid g4" style="margin-top:12px">${(()=>{const LP=pcts(d.map(x=>x.cnt));return d.map((l,li)=>`<div class="mini" style="background:${l.bg}"><span style="color:${l.c}">${l.i} ${l.n}</span><b>${l.cnt}</b> <span style="display:inline;color:var(--muted);font-size:13px">${LP[li]}%</span></div>`).join('')})()}</div>
    ${need.length&&role.r!=='mas'?`<div style="margin-top:12px"><b>🤝 Metodik yordam kerak (${need.length})</b><div class="row" style="margin-top:6px;gap:6px">${need.slice(0,12).map(c=>`<a href="#m-${esc(c.id)}" class="pill p-warn" style="text-decoration:none">${esc(c.fio)} • ${esc(c.tuman||'')}</a>`).join('')}${need.length>12?`<span class="pill p-gray">+${need.length-12}</span>`:''}</div></div>`:''}</div>`})()}
-  <div class="grid" style="margin-top:16px">
-    <div class="card"><h2>Oy yetakçilari</h2>${top.length?`<table>${top.map((x,i)=>`<tr><td><div class="rank r${i+1}">${i+1}</div></td><td><div class="row" style="gap:8px;flex-wrap:nowrap">${avatar(x.c.id,32)}<div>${pLink(x.c)}<div style="color:var(--muted);font-size:12px">${esc(x.c.maktab)} • ${esc(x.c.tuman||'')}</div></div></div></td><td class="n"><b>${x.v}</b></td></tr>`).join('')}</table>`:'<div class="empty">Bu oy hali baholanmagan</div>'}
-      <h2 style="margin-top:18px">Oylik ball taqsimoti</h2>
-      <div class="dist">${totals.length?dist.filter(d=>d.cnt).map(d=>`<i style="flex:${d.cnt};background:${d.c}" title="${d.n}: ${d.cnt}"></i>`).join(''):'<i style="flex:1;background:#ECE8F5"></i>'}</div>
-      <div class="lg">${dist.map(d=>`<span><i style="background:${d.c}"></i>${d.n}: ${d.cnt}</span>`).join('')}</div>
-    </div>
   </div>
 `;
 }

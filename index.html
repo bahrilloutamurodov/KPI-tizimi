@@ -888,16 +888,7 @@ function pageBosh(){
       <div class="lg">${dist.map(d=>`<span><i style="background:${d.c}"></i>${d.n}: ${d.cnt}</span>`).join('')}</div>
     </div>
   </div>
-  ${role.r!=='mas'?riskCard(all)+nomCard(all,quarterOf(m)):''}
-  <div class="card" style="margin-top:16px"><div class="row"><h2 style="margin:0">Monitoring topşiriqlari ijrosi — ${esc(t.label)}</h2><span class="sp"></span><a href="#vazifalar">Barça vazifalar →</a></div>
-    ${mon.length?mon.map(x=>{const p=clampW(pct1(x.done,x.n));return `<div class="dir" style="grid-template-columns:1fr 140px 60px"><div><div class="t">${esc(x.title)}${x.deadline?` <span style="color:var(--muted);font-weight:500">• muddat ${esc(x.deadline)}</span>`:''}</div><div class="bar"><i style="width:${p}%;background:${lvl(p).c}"></i></div></div><div style="color:var(--muted);font-size:12px;text-align:right">${x.done} / ${x.n} bajardi</div><div class="p">${Math.round(p)}%</div></div>`}).join(''):'<div class="empty">Bu oy uçun qöşimça monitoring topşiriği berilmagan</div>'}
-  </div>
-  <div class="grid g2" style="margin-top:16px">
-    <div class="card"><h2>Yönalişlar böyiça maslahatçilar statistikasi</h2><p class="sub" style="margin:-6px 0 6px">Bajarilganlik darajasi (olingan ball / maksimal ball) va kiritilgan işlar soni, ${esc(t.label)}</p>
-      ${dirStats.map((d,i)=>`<div class="dir" style="grid-template-columns:28px 1fr 60px 60px"><div class="k">${i+1}</div><div><div class="t">${esc(d.d)} <span style="color:var(--muted);font-weight:500">• ${t.criteria[i].max} ball</span></div><div class="bar"><i style="width:${d.pct??0}%;background:${d.pct==null?'#ECE8F5':lvl(d.pct).c}"></i></div></div><div style="text-align:right;color:var(--muted);font-size:12px">${d.w} iş</div><div class="p">${d.pct==null?'—':Math.round(d.pct)+'%'}</div></div>`).join('')}</div>
-    <div class="card"><h2>Hududlar kesimida</h2><div class="tw" style="max-height:420px;border:0"><table><tr><th>Hudud</th><th class="n">Maslahatçi</th><th class="n">Işlar</th><th class="n">Baholangan</th><th class="n">Örtaça</th><th></th></tr>
-      ${regStats.map(r=>`<tr><td>${esc(r.v)}</td><td class="n">${r.n}</td><td class="n">${r.w}</td><td class="n">${r.done}</td><td class="n"><b>${fmt(r.avg)}</b></td><td style="width:80px"><div class="bar"><i style="width:${clampW(r.avg)}%"></i></div></td></tr>`).join('')||'<tr><td colspan=6 class="empty">Maslahatçilar hali kiritilmagan</td></tr>'}</table></div></div>
-  </div>`;
+`;
 }
 
 /* ---------- VAZIFALAR ---------- */
@@ -1239,6 +1230,17 @@ function outSummary(list,m){
     <div class="mini"><span>Kengaş taşabbuslari ijrosi</span><b>${A.ini==null?'—':Math.round(A.ini)+'%'}</b></div>
    </div><p class="mode" style="opacity:1;color:var(--muted);margin-top:8px">Foizlar jami öquvçilar soniga nisbatan (katta va kiçik maktablar teng solişitiriladi). Bu körsatkiçlar hozirça KPI baliga qöşilmaydi — kuzatuv uçun.</p></div>`;
 }
+function dirRegCard(all,m){
+  const t=task(m);
+  const dirStats=DIRS.map((d,i)=>{let s=0,mx=0,w=0;all.forEach(c=>{const sc=scoreOf(m,c.id);if(sc&&sc.v&&sc.v[i]!=null&&sc.v[i]!==''){s+=Number(sc.v[i]);mx+=t.criteria[i].max}w+=itemsOf(c.id,m).filter(x=>x.crit===i).length});return {d,pct:mx?clampW(s/mx*100):null,w}});
+  const regStats=VILOYATLAR.map(v=>{const cs=all.filter(c=>c.viloyat===v);const tv=cs.map(c=>monthTotal(m,c.id)).filter(x=>x!=null);return {v,n:cs.length,done:tv.length,w:cs.reduce((a,c)=>a+itemsOf(c.id,m).length,0),avg:tv.length?tv.reduce((a,b)=>a+b,0)/tv.length:null}}).filter(r=>r.n>0).sort((a,b)=>(b.avg??-1)-(a.avg??-1));
+  return `  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h2>Yönalişlar böyiça maslahatçilar statistikasi</h2><p class="sub" style="margin:-6px 0 6px">Bajarilganlik darajasi (olingan ball / maksimal ball) va kiritilgan işlar soni, ${esc(t.label)}</p>
+      ${dirStats.map((d,i)=>`<div class="dir" style="grid-template-columns:28px 1fr 60px 60px"><div class="k">${i+1}</div><div><div class="t">${esc(d.d)} <span style="color:var(--muted);font-weight:500">• ${t.criteria[i].max} ball</span></div><div class="bar"><i style="width:${d.pct??0}%;background:${d.pct==null?'#ECE8F5':lvl(d.pct).c}"></i></div></div><div style="text-align:right;color:var(--muted);font-size:12px">${d.w} iş</div><div class="p">${d.pct==null?'—':Math.round(d.pct)+'%'}</div></div>`).join('')}</div>
+    <div class="card"><h2>Hududlar kesimida</h2><div class="tw" style="max-height:420px;border:0"><table><tr><th>Hudud</th><th class="n">Maslahatçi</th><th class="n">Işlar</th><th class="n">Baholangan</th><th class="n">Örtaça</th><th></th></tr>
+      ${regStats.map(r=>`<tr><td>${esc(r.v)}</td><td class="n">${r.n}</td><td class="n">${r.w}</td><td class="n">${r.done}</td><td class="n"><b>${fmt(r.avg)}</b></td><td style="width:80px"><div class="bar"><i style="width:${clampW(r.avg)}%"></i></div></td></tr>`).join('')||'<tr><td colspan=6 class="empty">Maslahatçilar hali kiritilmagan</td></tr>'}</table></div></div>
+  </div>`;
+}
 function pageTahlil(){
   const list=scopeList(), m=view.month, q=quarterOf(m);
   const cal=calibration(list,m);
@@ -1250,6 +1252,7 @@ function pageTahlil(){
     <button class="btn" data-rep="oy">${esc(task(m).label)} — oylik hisobot (Word)</button><button class="btn acc" data-rep="chorak">${esc(q.n)} — hisobot (Word)</button><button class="btn ghost" data-rep="csv">Jadval (CSV)</button><button class="btn" id="xlsRep">📊 Excel hisobot (7 varaq)</button></div>
    <p class="mode" style="opacity:1;color:var(--muted);margin-top:8px">Hisobot tanlangan hudud böyiça tuziladi: asosiy raqamlar, darajalar, top-10, xavf guruhi, hududlar jadvali, natija körsatkiçlari va avtomatik xulosalar.</p></div>
   <div class="card" style="margin-top:16px"><h2>Oylar böyiça dinamika (örtaça ball)</h2>${dynChart(list)}</div>
+  ${dirRegCard(list.filter(isActiveC),m)}
   ${nomCard(list,q)}
   ${riskCard(list)}
   ${outSummary(list,m)}

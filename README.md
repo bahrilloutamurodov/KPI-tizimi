@@ -20,7 +20,11 @@ Demo versiyadagi barça ma'lumotlar soxta. Ular faqat foydalanuvçining öz brau
 - **Maslahatçi AI:** maslahatçi, mutaxassis, ota-ona va öquvçi uçun AI yordamçi (faqat claude.ai orqali oçilganda işlaydi).
 - **Kadrlar zaxirasi:** tanlov bosqiçlari va lavozim profili.
 - **Tahlil:** Özbekiston xaritasi, erkak/ayol nisbati, maslahatçilar darajalari, xavf guruhi, baholaş adolatini tekşiriş, nominatsiyalar, Word/CSV hisobotlar, özgarişlar tarixi.
-- **Dizayn:** guruhlangan yon menyu, telefonda pastki tezkor menyu, yagona uslubdagi ikonkalar ([Phosphor Icons](https://phosphoricons.com), MIT litsenziyasi).
+- **Maslahatçi portfoliosi:** sertifikat, diplom va tanlov yutuqlari alohida bölimda; tuman mutaxassisi tasdiqlaydi.
+- **Tanlovlar:** kitobxonlik, loyihalar, metodik işlanma va boşqa tanlovlar: e'lon qiliş, iş topşiriş, ğoliblarni belgilaş.
+- **Kun sözi:** boş sahifada har kuni yangi maqol yoki hikmat va bugungi eslatmalar.
+- **Murojaat boti:** mavzu tanlab savol yuboriş va mutaxassisdan javob oliş; sahifa pastida aloqa ma'lumotlari (administrator töldiradi).
+- **Dizayn:** «Kelajak markazlari» brendbuki ranglari va stikerlari, guruhlangan yon menyu, telefonda pastki tezkor menyu. Ikonkalar: [Phosphor Icons](https://phosphoricons.com) (MIT). Sarlavha şrifti: Sofia Sans Condensed (SIL OFL).
 
 ## Fayllar
 

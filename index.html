@@ -835,7 +835,6 @@ function renderRole(){
 function authSide(){
   const logo=document.querySelector('.hdr .logo')?.src||'';
   return `<aside class="auth-side">
-   <svg class="auth-swoosh" viewBox="0 0 400 600" fill="none" aria-hidden="true"><path d="M-40 520 C 80 380, 160 560, 260 420 S 380 260, 460 300" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".14"/><path d="M-40 580 C 100 470, 190 620, 300 500 S 420 380, 470 400" stroke="#F4B740" stroke-width="4" stroke-linecap="round" opacity=".5"/></svg>
    ${logo?`<img class="auth-logo" src="${logo}" alt="Kelajak markazlari">`:''}
    <div class="auth-copy"><h1>KELAJAK<br>MONITORING</h1>
     <p>Faoliyatni nazorat qiliş, metodik yordam körsatiş va rağbatlantiriş uçun yagona baholaş platformasi.</p>
